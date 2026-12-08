@@ -1,0 +1,588 @@
+{
+  "practical": {
+    "frere-hall": {
+      "kind": "gardens",
+      "en": {
+        "tagline": "Gothic arches and Sadequain’s ceiling",
+        "plan": "Start on the lawn side. Give the upper gallery its own time slot if the ceiling mural is your priority.",
+        "notes": "For a visit without stairs, use the garden path to see the arches and balconies, then cross back for the tower."
+      },
+      "ur": {
+        "tagline": "گوتھک محرابیں اور صادقین کی چھت",
+        "plan": "سبزہ زار سے شروع کریں۔ چھت کی مصوری مقصد ہو تو بالائی گیلری کے لیے الگ وقت رکھیں۔",
+        "notes": "سیڑھیوں کے بغیر سیر کے لیے باغ سے محرابیں اور بالکونیاں دیکھیں، پھر برج کے لیے باغ پار کریں۔"
+      }
+    },
+    "mohatta-palace": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Two colours of stone in a Clifton palace",
+        "plan": "Spend most of an hour in one exhibition and use the last ten minutes for the side pavilions and courtyard.",
+        "notes": "Deposit your phone at the entrance as the museum directs. Take exterior photos before depositing it or after collecting it."
+      },
+      "ur": {
+        "tagline": "کلفٹن کے محل میں دو رنگ کا پتھر",
+        "plan": "ایک گھنٹے کا زیادہ حصہ کسی ایک نمائش میں گزاریں اور آخری دس منٹ بغلی چھتریوں اور صحن کو دیں۔",
+        "notes": "عجائب گھر کی ہدایت پر فون دروازے پر جمع کریں۔ بیرونی تصاویر جمع کرنے سے پہلے یا واپس لینے کے بعد بنائیں۔"
+      }
+    },
+    "quaid-e-azam-house": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Jinnah’s residence at Flagstaff House",
+        "plan": "Allow a few minutes for the garden and veranda before the museum rooms. Pair it with Wazir Mansion on a separate ride into Kharadar.",
+        "notes": "Keep the Wednesday closure in mind. For a Wednesday outing, make Frere Hall’s exterior your Civil Lines stop."
+      },
+      "ur": {
+        "tagline": "فلیگ اسٹاف ہاؤس میں جناح کی رہائش",
+        "plan": "کمروں میں جانے سے پہلے باغ اور برآمدے کو چند منٹ دیں۔ وزیر مینشن بھی دیکھنا ہو تو کھارادر تک الگ سواری لیں۔",
+        "notes": "بدھ کی بندش یاد رکھیں۔ بدھ کی سیر میں سول لائنز میں فریئر ہال کا بیرونی پڑاؤ رکھیں۔"
+      }
+    },
+    "wazir-mansion": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Jinnah’s birthplace in the lanes of Kharadar",
+        "plan": "Walk the final lane instead of trying to reach the doorstep by car. Leave time for the façade and the rooms with personal belongings.",
+        "notes": "Meet your driver back on the wider approach road and leave the doorstep clear for neighbours and deliveries."
+      },
+      "ur": {
+        "tagline": "کھارادر کی گلیوں میں جناح کی جائے پیدائش",
+        "plan": "گاڑی دروازے تک لانے کے بجائے آخری گلی پیدل چلیں۔ سامنے کی بناوٹ اور ذاتی سامان کے کمروں کو وقت دیں۔",
+        "notes": "واپسی پر چوڑی سڑک پر ڈرائیور سے ملیں۔ پڑوسیوں اور سامان کی آمد کے لیے دہلیز کھلی رکھیں۔"
+      }
+    },
+    "national-museum": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Indus objects and Gandhara sculpture",
+        "plan": "Choose the Indus and Gandhara collections for a first visit, then fit in manuscripts or coins according to your interests.",
+        "notes": "Regroup at the front steps and use gallery labels to compare objects. If visiting Burns Road the same day, go to the museum before your meal."
+      },
+      "ur": {
+        "tagline": "وادیٔ سندھ کے نوادرات اور گندھارا کے مجسمے",
+        "plan": "پہلی سیر کے لیے وادیٔ سندھ اور گندھارا کے مجموعے چنیں، پھر دلچسپی کے مطابق قلمی نسخے یا سکے شامل کریں۔",
+        "notes": "سامنے کی سیڑھیوں پر اکٹھے ہوں اور گیلری کی تختیوں سے اشیا کا فرق دیکھیں۔ اسی دن برنس روڈ جانا ہو تو کھانے سے پہلے عجائب گھر دیکھیں۔"
+      }
+    },
+    "paf-museum": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Outdoor aircraft and the Air Force Archives",
+        "plan": "Start with the aircraft while it is cooler outside. Make the outdoor aircraft your main stop during Archives Gallery renovations, and give the Maritime Museum a separate time slot.",
+        "notes": "Stay off aircraft platforms. Use the Air Force Museum’s own gate when ordering a ride, especially if you are visiting both Karsaz museums."
+      },
+      "ur": {
+        "tagline": "کھلے میدان میں طیارے اور فضائیہ کی دستاویزات",
+        "plan": "باہر گرمی کم ہو تو طیاروں سے شروع کریں۔ دستاویزی گیلری کی مرمت کے دوران کھلے میدان کے طیاروں کو مرکزی پڑاؤ رکھیں اور بحری عجائب گھر کو الگ وقت دیں۔",
+        "notes": "طیاروں کے چبوتروں پر نہ چڑھیں۔ سواری کے لیے فضائیہ کے عجائب گھر کا اپنا دروازہ منتخب کریں، خاص طور پر اگر کارساز کے دونوں عجائب گھر دیکھیں۔"
+      }
+    },
+    "maritime-museum": {
+      "kind": "museum",
+      "en": {
+        "tagline": "A submarine and galleries on seafaring",
+        "plan": "See the vessels before the galleries if daylight is short. Choose one indoor gallery after the submarine.",
+        "notes": "Submarine entry has a separate ticket. Leave school bags and food outside the museum building as the visitor guidance directs."
+      },
+      "ur": {
+        "tagline": "آبدوز اور جہاز رانی کی گیلریاں",
+        "plan": "دن کی روشنی کم ہو تو گیلریوں سے پہلے جہاز دیکھیں۔ آبدوز کے بعد اندر کی ایک گیلری چنیں۔",
+        "notes": "آبدوز کے اندر جانے کا الگ ٹکٹ ہے۔ زائرین کی ہدایت کے مطابق اسکول کے بستے اور کھانا عمارت سے باہر رکھیں۔"
+      }
+    },
+    "sbp-museum": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Coins and banknotes in an old banking hall",
+        "plan": "Arrive in the morning to see the currency cases before the lunch break. Ask at reception about a guided visit.",
+        "notes": "Email the museum in advance for parking. Use the museum entrance rather than joining a bank queue."
+      },
+      "ur": {
+        "tagline": "پرانی بینک عمارت میں سکے اور نوٹ",
+        "plan": "صبح پہنچیں تاکہ دوپہر کے وقفے سے پہلے کرنسی کی الماریاں دیکھ سکیں۔ رہنمائی والے دورے کے لیے استقبالیے پر پوچھیں۔",
+        "notes": "پارکنگ کے لیے عجائب گھر کو پہلے ای میل کریں۔ بینک کی قطار کے بجائے عجائب گھر کے دروازے سے جائیں۔"
+      }
+    },
+    "magnifiscience-centre": {
+      "kind": "museum",
+      "en": {
+        "tagline": "Hands-on science for a family visit",
+        "plan": "Pick two exhibit areas with a break in between. Give children time to repeat an experiment rather than hurrying from station to station.",
+        "notes": "Match the ticket to the floors in your plan. Leave room at the controls for the next group when you finish."
+      },
+      "ur": {
+        "tagline": "خاندان کے ساتھ عملی سائنسی تجربات",
+        "plan": "دو نمائشی حصے چنیں اور بیچ میں وقفہ رکھیں۔ ایک سے دوسرے اسٹیشن تک جلدی کے بجائے بچوں کو تجربہ دہرانے دیں۔",
+        "notes": "ٹکٹ اپنے پروگرام کی منزلوں کے مطابق لیں۔ تجربہ ختم ہو تو آلات کے پاس اگلے گروپ کو جگہ دیں۔"
+      }
+    },
+    "empress-market": {
+      "kind": "market",
+      "en": {
+        "tagline": "A clock tower above Saddar’s working market",
+        "plan": "Give the tower and central arch the first few minutes, then choose one aisle. Leave extra time if you want to compare prices.",
+        "notes": "Meet by a specific point on the Preedy Street pavement. Keep the archway clear for shoppers and deliveries."
+      },
+      "ur": {
+        "tagline": "صدر کے فعال بازار کے اوپر گھڑیال",
+        "plan": "پہلے چند منٹ گھڑیال اور مرکزی محراب کو دیں، پھر ایک راہداری چنیں۔ قیمتوں کے موازنے کے لیے الگ وقت رکھیں۔",
+        "notes": "پریڈی اسٹریٹ کے فٹ پاتھ پر کوئی خاص مقام طے کریں۔ خریداروں اور سامان کی آمد کے لیے محراب کھلی رکھیں۔"
+      }
+    },
+    "burns-road": {
+      "kind": "market",
+      "en": {
+        "tagline": "A food walk from Fresco Chowk",
+        "plan": "Choose one dinner counter and a separate sweet stop. Keep both close to Fresco Chowk for a quick outing.",
+        "notes": "Order and pay at each shop. Keep children on the pavement between stops and arrange a pickup away from the queues."
+      },
+      "ur": {
+        "tagline": "فریسکو چوک سے کھانے کی سیر",
+        "plan": "کھانے کا ایک کاؤنٹر اور مٹھائی کا الگ پڑاؤ چنیں۔ مختصر سیر میں دونوں کو فریسکو چوک کے پاس رکھیں۔",
+        "notes": "ہر دکان پر الگ آرڈر اور ادائیگی کریں۔ بچوں کو پڑاؤ کے بیچ فٹ پاتھ پر رکھیں اور قطاروں سے دور سواری طے کریں۔"
+      }
+    },
+    "karachi-zoo": {
+      "kind": "gardens",
+      "en": {
+        "tagline": "Family paths through old municipal gardens",
+        "plan": "Use the Nishtar Road gate and choose a shaded garden pause and two nearby animal areas before returning.",
+        "notes": "Wednesday entry is reserved for women and children. Keep food away from enclosures and stay behind the rails."
+      },
+      "ur": {
+        "tagline": "پرانے بلدیاتی باغ میں خاندانی چہل قدمی",
+        "plan": "نشتر روڈ کا دروازہ لیں اور واپسی سے پہلے سایہ دار باغ میں وقفہ اور جانوروں کے دو قریبی حصے چنیں۔",
+        "notes": "بدھ کا داخلہ خواتین اور بچوں کے لیے مخصوص ہے۔ کھانا باڑوں سے دور رکھیں اور ریلنگ کے پیچھے رہیں۔"
+      }
+    },
+    "bagh-ibn-e-qasim": {
+      "kind": "gardens",
+      "en": {
+        "tagline": "Clifton’s long garden axis and lawns",
+        "plan": "Use the first cross path for a short loop with children. Save the full central axis for a cooler part of the day.",
+        "notes": "Carry water for exposed sections. Agree on one park gate before splitting up or continuing to Sea View."
+      },
+      "ur": {
+        "tagline": "کلفٹن کی لمبی مرکزی راہ اور سبزہ زار",
+        "plan": "بچوں کے ساتھ پہلی آڑی راہ سے مختصر چکر لگائیں۔ پوری مرکزی راہ دن کے ٹھنڈے حصے کے لیے رکھیں۔",
+        "notes": "بے سایہ حصوں کے لیے پانی لائیں۔ گروپ الگ کرنے یا سی ویو جانے سے پہلے باغ کا ایک دروازہ طے کریں۔"
+      }
+    },
+    "clifton-beach": {
+      "kind": "coast",
+      "en": {
+        "tagline": "A promenade facing the Arabian Sea",
+        "plan": "Go late in the afternoon and take a paved out-and-back walk. Turn earlier if the wind makes the exposed stretch uncomfortable.",
+        "notes": "Keep children back from surf and moving rides. Agree on price and duration before taking a vendor’s ride."
+      },
+      "ur": {
+        "tagline": "بحیرۂ عرب کے سامنے ساحلی راہ",
+        "plan": "سہ پہر کے آخری حصے میں پختہ راہ پر آگے جا کر لوٹیں۔ کھلے حصے میں تیز ہوا سے دشواری ہو تو پہلے مڑیں۔",
+        "notes": "بچوں کو لہروں اور چلتی سواریوں سے پیچھے رکھیں۔ دکاندار کی سواری سے پہلے کرایہ اور مدت طے کریں۔"
+      }
+    },
+    "masjid-e-tooba": {
+      "kind": "worship",
+      "en": {
+        "tagline": "A low white dome and slender minaret",
+        "plan": "Make the pavement view your main stop. For an interior visit, use the mosque’s prayer schedule and ask which entrance visitors use.",
+        "notes": "Dress for a working mosque, keep the prayer entrance clear and ask before taking a photo inside."
+      },
+      "ur": {
+        "tagline": "سفید گنبد اور باریک مینار",
+        "plan": "فٹ پاتھ کے منظر کو مرکزی پڑاؤ رکھیں۔ اندر جانے کے لیے نماز کا وقت دیکھیں اور زائرین کا دروازہ پوچھیں۔",
+        "notes": "فعال مسجد کے لحاظ سے لباس پہنیں، نماز کا دروازہ کھلا رکھیں اور اندر تصویر سے پہلے پوچھیں۔"
+      }
+    },
+    "st-patricks-cathedral": {
+      "kind": "worship",
+      "en": {
+        "tagline": "A Gothic cathedral and its forecourt memorial",
+        "plan": "Set aside one stop for the memorial and one for the cathedral façade. Plan an interior visit around parish services.",
+        "notes": "Keep the steps clear as a service ends. For a second nearby stop, walk toward Empress Market on marked crossings."
+      },
+      "ur": {
+        "tagline": "گوتھک گرجا اور صحن کی یادگار",
+        "plan": "ایک پڑاؤ یادگار اور دوسرا گرجے کے سامنے کے لیے رکھیں۔ اندر کی سیر پیرش کی عبادت کے حساب سے رکھیں۔",
+        "notes": "عبادت ختم ہو تو سیڑھیاں کھلی رکھیں۔ دوسرے قریبی پڑاؤ کے لیے پیدل گزرگاہوں سے ایمپریس مارکیٹ کی طرف جائیں۔"
+      }
+    },
+    "st-andrews-church": {
+      "kind": "worship",
+      "en": {
+        "tagline": "The Scottish Kirk’s spire above Saddar",
+        "plan": "Use the church as a short exterior stop before the market and allow time to find a sightline through the trees.",
+        "notes": "Stay on the public side of the boundary and arrange any interior visit with the congregation."
+      },
+      "ur": {
+        "tagline": "صدر کے اوپر اسکاٹش کرک کا مینار",
+        "plan": "بازار سے پہلے چرچ کا مختصر بیرونی پڑاؤ رکھیں اور درختوں کے بیچ سے منظر ڈھونڈنے کا وقت رکھیں۔",
+        "notes": "احاطے کی حد سے عوامی جانب رہیں اور اندر کا دورہ مقامی جماعت سے طے کریں۔"
+      }
+    },
+    "swaminarayan-mandir": {
+      "kind": "worship",
+      "en": {
+        "tagline": "A temple courtyard off the former Bunder Road",
+        "plan": "Give the decorated gate its own pause and ask about the visitor path into the courtyard before continuing through the old city.",
+        "notes": "Keep the prayer approach clear and get permission before photographing a shrine or ceremony."
+      },
+      "ur": {
+        "tagline": "سابقہ بندر روڈ کے ساتھ مندر کا صحن",
+        "plan": "آراستہ دروازے پر ٹھہریں اور پرانے شہر میں آگے جانے سے پہلے صحن میں زائرین کا راستہ پوچھیں۔",
+        "notes": "عبادت کا راستہ کھلا رکھیں اور مقدس حصے یا رسم کی تصویر سے پہلے اجازت لیں۔"
+      }
+    },
+    "panchmukhi-hanuman-temple": {
+      "kind": "worship",
+      "en": {
+        "tagline": "A working temple in Soldiers Bazaar",
+        "plan": "Take the last lane on foot and make the entrance your first stop. Avoid scheduling a tight pickup while the lane is busy.",
+        "notes": "Ask the attendant which parts visitors may use. Let worshippers go ahead and save photographs for the exterior unless staff invite you to take one."
+      },
+      "ur": {
+        "tagline": "سولجر بازار میں فعال مندر",
+        "plan": "آخری گلی پیدل چلیں اور دروازے کو پہلا پڑاؤ رکھیں۔ گلی مصروف ہو تو واپسی کی سواری کے لیے تنگ وقت نہ رکھیں۔",
+        "notes": "منتظم سے زائرین کے لیے کھلے حصے پوچھیں۔ عبادت گزاروں کو پہلے گزرنے دیں اور اندر کی تصویر صرف اجازت سے لیں۔"
+      }
+    },
+    "denso-hall": {
+      "kind": "exterior",
+      "en": {
+        "tagline": "An old reading hall on M. A. Jinnah Road",
+        "plan": "Allow a short daylight stop. Walk past the frontage once, then cross at a designated crossing for a wider look at the clock and arches.",
+        "notes": "For an event inside the old library, use the organizer’s entrance instructions. Keep the neighboring shopfronts clear."
+      },
+      "ur": {
+        "tagline": "ایم اے جناح روڈ پر پرانی مطالعہ گاہ",
+        "plan": "دن کی روشنی میں مختصر پڑاؤ رکھیں۔ پہلی بار سامنے کے ساتھ چلیں، پھر گھڑی اور محرابوں کے کھلے منظر کے لیے مقررہ گزرگاہ سے پار کریں۔",
+        "notes": "پرانے کتب خانے کے اندر تقریب کے لیے منتظم کی داخلے کی ہدایت دیکھیں۔ ساتھ والی دکانوں کے دروازے کھلے رکھیں۔"
+      }
+    },
+    "hindu-gymkhana": {
+      "kind": "performance",
+      "en": {
+        "tagline": "Domed pavilions at Karachi’s performing arts academy",
+        "plan": "For an architecture stop, come in daylight and view the pavilions from the approach. If attending a show, leave time for the ticket check.",
+        "notes": "Follow the entrance named on your NAPA event details and check the show’s camera rules before taking equipment."
+      },
+      "ur": {
+        "tagline": "کراچی کی فنون اکیڈمی میں گنبد دار چھتریاں",
+        "plan": "تعمیر دیکھنے کے لیے دن میں آئیں اور راستے سے چھتریاں دیکھیں۔ شو کے لیے ٹکٹ کی جانچ کا وقت رکھیں۔",
+        "notes": "ناپا کی تقریب میں بتایا ہوا دروازہ لیں اور آلات لانے سے پہلے شو کے فوٹوگرافی قواعد دیکھیں۔"
+      }
+    },
+    "karachi-port-trust-building": {
+      "kind": "exterior",
+      "en": {
+        "tagline": "A curved harbour office and its dome",
+        "plan": "Walk the Eduljee Dinshaw Road frontage slowly for the dome and curved wing. Leave time for Kharadar if you are combining the two stops.",
+        "notes": "Keep office and delivery entrances clear. Use a safe public pavement for photos and follow directions from site security."
+      },
+      "ur": {
+        "tagline": "بندرگاہ کے دفتر کا خم اور گنبد",
+        "plan": "گنبد اور خم دار بازو کے لیے ایڈلجی ڈنشا روڈ کے سامنے آہستہ چلیں۔ کھارادر بھی شامل ہو تو اس کے لیے وقت رکھیں۔",
+        "notes": "دفتر اور سامان کے دروازے کھلے رکھیں۔ تصویر عوامی فٹ پاتھ سے لیں اور حفاظتی عملے کی ہدایت مانیں۔"
+      }
+    },
+    "karachi-cantt-station": {
+      "kind": "rail",
+      "en": {
+        "tagline": "The stone passenger frontage of Karachi Cantonment",
+        "plan": "Plan the building stop from the forecourt before departure and leave a separate boarding buffer. Use the ticketed station name on your ride booking.",
+        "notes": "Keep luggage out of the taxi lanes and ticket queues. Follow railway staff instructions for any platform access."
+      },
+      "ur": {
+        "tagline": "کراچی کینٹ کا پتھریلا مسافر داخلہ",
+        "plan": "روانگی سے پہلے سامنے کے صحن سے عمارت دیکھیں اور ٹرین پر چڑھنے کے لیے الگ وقت رکھیں۔ سواری میں ٹکٹ والا اسٹیشن لکھیں۔",
+        "notes": "سامان ٹیکسی کی لین اور ٹکٹ کی قطاروں سے دور رکھیں۔ پلیٹ فارم پر جانے کے لیے ریلوے عملے کی ہدایات مانیں۔"
+      }
+    },
+    "karachi-city-station": {
+      "kind": "rail",
+      "en": {
+        "tagline": "Old port railway arches in the Railway Quarter",
+        "plan": "Visit the public frontage before another Railway Quarter stop such as MagnifiScience, then continue on the street.",
+        "notes": "Use the City station pin on Chundrigar Road and keep away from tracks. Passenger access follows railway instructions."
+      },
+      "ur": {
+        "tagline": "ریلوے کوارٹر میں پرانی بندرگاہ کی ریلوے محرابیں",
+        "plan": "میگنیفائی سائنس جیسے ریلوے کوارٹر کے دوسرے پڑاؤ سے پہلے عوامی سامنے دیکھیں، پھر سڑک سے آگے جائیں۔",
+        "notes": "چندریگر روڈ کا سٹی اسٹیشن نقشہ لیں اور پٹری سے دور رہیں۔ مسافر ریلوے کی ہدایات کے مطابق داخل ہوں۔"
+      }
+    },
+    "chaukhandi-tombs": {
+      "kind": "heritage",
+      "en": {
+        "tagline": "Carved sandstone tombs east of Karachi",
+        "plan": "Plan a daylight visit with a round-trip driver and time to compare the carving on two clusters of tombs.",
+        "notes": "Bring drinking water for the exposed walk. Stay on the routes between graves and keep hands and bags clear of the carved stone."
+      },
+      "ur": {
+        "tagline": "کراچی کے مشرق میں تراشیدہ ریتلے پتھر کے مقبرے",
+        "plan": "دن کی روشنی میں آنے جانے کی سواری رکھیں اور مقبروں کے دو گروہوں کی تراش کا موازنہ کرنے کو وقت دیں۔",
+        "notes": "کھلی راہ کے لیے پانی لائیں۔ قبروں کے بیچ راستوں پر رہیں اور ہاتھ اور تھیلے نقش والے پتھروں سے دور رکھیں۔"
+      }
+    },
+    "varun-dev-temple": {
+      "kind": "worship",
+      "en": {
+        "tagline": "A carved stone tower on Manora’s waterfront",
+        "plan": "Make the waterfront exterior your stop. Combine the temple and harbour view while it is light, with a return pickup booked in advance.",
+        "notes": "Follow the permitted waterfront path and keep clear of closed walls and sea edges while looking for a camera angle."
+      },
+      "ur": {
+        "tagline": "منوڑہ کے ساحل پر تراشیدہ پتھریلا برج",
+        "plan": "ساحلی بیرونی منظر کو پڑاؤ رکھیں۔ روشنی میں مندر اور بندرگاہ ساتھ دیکھیں اور واپسی پہلے طے کریں۔",
+        "notes": "اجازت والے ساحلی راستے پر چلیں اور تصویر کا زاویہ ڈھونڈتے وقت بند دیواروں اور سمندر کے کنارے سے دور رہیں۔"
+      }
+    },
+    "sandspit-beach": {
+      "kind": "coast",
+      "en": {
+        "tagline": "Open water and a turtle-nesting shoreline",
+        "plan": "Start with a short daylight walk and turn back toward the same access point before the water narrows the shore.",
+        "notes": "Stay clear of marked nesting areas. Leave the flash off around wildlife and do not take vehicles onto the sand."
+      },
+      "ur": {
+        "tagline": "کھلا سمندر اور کچھوؤں کے انڈے دینے کا ساحل",
+        "plan": "دن میں مختصر چہل قدمی کریں اور پانی سے کنارہ تنگ ہونے سے پہلے اسی رسائی کو لوٹیں۔",
+        "notes": "انڈے دینے کی نشان زدہ جگہوں سے دور رہیں۔ جنگلی حیات کے پاس فلیش بند رکھیں اور گاڑی ریت پر نہ لے جائیں۔"
+      }
+    },
+    "french-beach": {
+      "kind": "coast",
+      "en": {
+        "tagline": "Rock shelves and coastal huts west of Karachi",
+        "plan": "Agree on your hut or designated access and return car before leaving. Keep your walk to open, dry ground with the same route back.",
+        "notes": "Wear shoes with grip and keep away from wet ledges. Carry water and agree what the hut booking covers before paying."
+      },
+      "ur": {
+        "tagline": "مغربی کراچی میں چٹانوں کی تہیں اور ساحلی جھونپڑیاں",
+        "plan": "نکلنے سے پہلے جھونپڑی یا مقررہ رسائی اور واپسی کی گاڑی طے کریں۔ کھلی خشک زمین پر چلیں اور اسی راستے سے لوٹیں۔",
+        "notes": "گرفت والے جوتے پہنیں اور گیلی چٹانوں سے دور رہیں۔ پانی لائیں اور ادائیگی سے پہلے طے کریں کہ بکنگ میں کیا شامل ہے۔"
+      }
+    },
+    "karachi-safari-park": {
+      "kind": "gardens",
+      "en": {
+        "tagline": "A family circuit on the paths near the lake",
+        "plan": "Use the lake path for a short circuit and choose one optional activity rather than trying to cover the whole park.",
+        "notes": "Regroup at the University Road gate. Stay outside animal barriers and use the designated entrance for individual activities."
+      },
+      "ur": {
+        "tagline": "جھیل کی راہوں پر مختصر خاندانی چکر",
+        "plan": "مختصر چکر کے لیے جھیل کی راہ لیں اور پورا پارک گھومنے کے بجائے ایک اضافی سرگرمی چنیں۔",
+        "notes": "یونیورسٹی روڈ کے دروازے پر اکٹھے ہوں۔ جانوروں کی باڑ سے باہر رہیں اور ہر سرگرمی کا مقررہ دروازہ لیں۔"
+      }
+    },
+    "hill-park": {
+      "kind": "gardens",
+      "en": {
+        "tagline": "Uphill garden paths and views across PECHS",
+        "plan": "Use the lower loop if you want fewer slopes. Save a higher public path for a separate viewpoint stop.",
+        "notes": "Wear shoes for the incline and keep your return pickup at the park gate rather than the viewpoint."
+      },
+      "ur": {
+        "tagline": "باغ کی چڑھائی اور پی ای سی ایچ ایس کے منظر",
+        "plan": "کم ڈھلوان چاہیے تو نچلا چکر لیں۔ منظر کے الگ پڑاؤ کے لیے بلند عوامی راہ رکھیں۔",
+        "notes": "چڑھائی کے مطابق جوتے پہنیں اور واپسی کی سواری منظر والی جگہ کے بجائے پارک کے دروازے پر رکھیں۔"
+      }
+    },
+    "kmc-building": {
+      "kind": "exterior",
+      "en": {
+        "tagline": "A municipal clock tower on old Bunder Road",
+        "plan": "Allow a short architecture stop from the pavement. Walk one block along M. A. Jinnah Road if you want to compare the civic façades.",
+        "notes": "Use a crossing for the opposite viewpoint and leave working entrances clear. Coordinate indoor events with their organizer."
+      },
+      "ur": {
+        "tagline": "پرانی بندر روڈ پر بلدیہ کا گھڑیال",
+        "plan": "فٹ پاتھ سے فنِ تعمیر کا مختصر پڑاؤ رکھیں۔ شہری عمارتوں کا موازنہ چاہیے تو ایم اے جناح روڈ پر ایک بلاک پیدل چلیں۔",
+        "notes": "دوسری جانب منظر کے لیے گزرگاہ استعمال کریں اور دفتری دروازے کھلے رکھیں۔ اندر کی تقریبات کے لیے منتظم سے بات کریں۔"
+      }
+    },
+    "habib-bank-plaza": {
+      "kind": "exterior",
+      "en": {
+        "tagline": "A modern tower in Karachi’s banking district",
+        "plan": "Start farther down Chundrigar Road for a full view. Save the close-up for a quick detour past the frontage.",
+        "notes": "Use public pavements and keep bank entrances clear. The State Bank Museum is a separate nearby indoor visit."
+      },
+      "ur": {
+        "tagline": "کراچی کے بینکاری علاقے میں جدید برج",
+        "plan": "پورے منظر کے لیے چندریگر روڈ پر فاصلے سے شروع کریں۔ قریب کی تصویر کے لیے عمارت کے سامنے مختصر موڑ رکھیں۔",
+        "notes": "عوامی فٹ پاتھ لیں اور بینک کے دروازے کھلے رکھیں۔ اسٹیٹ بینک عجائب گھر قریب کا الگ اندرونی دورہ ہے۔"
+      }
+    },
+    "sindh-high-court": {
+      "kind": "exterior",
+      "en": {
+        "tagline": "Court Road’s stone civic frontage",
+        "plan": "Give the façade a short stop in daylight. Keep the rest of the walk on public roads around Civil Lines.",
+        "notes": "Keep the court approach clear for visitors. Follow security directions and leave checkpoints and people out of photographs."
+      },
+      "ur": {
+        "tagline": "کورٹ روڈ کی پتھریلی عدالتی عمارت",
+        "plan": "دن کی روشنی میں سامنے کا مختصر پڑاؤ رکھیں۔ باقی سیر سول لائنز کی عوامی سڑکوں پر رکھیں۔",
+        "notes": "عدالت آنے والوں کے لیے راستہ کھلا رکھیں۔ حفاظتی ہدایات مانیں اور چوکیوں اور لوگوں کو تصویر میں شامل نہ کریں。"
+      }
+    }
+  },
+  "profiles": {
+    "museum": {
+      "en": {
+        "type": "Museum",
+        "access": "Use the visitor entrance and begin with the gallery or display that matters most to you.",
+        "fee": "Start at the visitor desk for admission and any separate exhibit ticket."
+      },
+      "ur": {
+        "type": "عجائب گھر",
+        "access": "زائرین کا دروازہ لیں اور اپنی دلچسپی کی گیلری یا نمائش سے آغاز کریں۔",
+        "fee": "داخلے اور الگ نمائش کے ٹکٹ کے لیے زائرین کے کاؤنٹر سے شروع کریں۔"
+      }
+    },
+    "gardens": {
+      "en": {
+        "type": "Garden or park",
+        "access": "Start early or in the late afternoon and use a shorter loop in midday heat.",
+        "fee": "Budget separately for optional rides or concessions inside the grounds."
+      },
+      "ur": {
+        "type": "باغ یا پارک",
+        "access": "صبح جلد یا سہ پہر میں شروع کریں اور دوپہر کی گرمی میں مختصر چکر لیں۔",
+        "fee": "احاطے میں اختیاری سواریوں اور دکانوں کے لیے الگ رقم رکھیں۔"
+      }
+    },
+    "market": {
+      "en": {
+        "type": "Food and shopping street",
+        "access": "Plan around the shops you want to visit. Each business sets its trading hours.",
+        "fee": "Pay each vendor directly for shopping, meals or snacks."
+      },
+      "ur": {
+        "type": "کھانے اور خریداری کی جگہ",
+        "access": "اپنی پسند کی دکانوں کے حساب سے وقت رکھیں۔ ہر کاروبار کے اوقات الگ ہیں۔",
+        "fee": "خریداری، کھانے یا ناشتے کی ادائیگی متعلقہ دکاندار کو کریں۔"
+      }
+    },
+    "coast": {
+      "en": {
+        "type": "Coastal walk",
+        "access": "Set out in daylight and leave time to return to the same access point.",
+        "fee": "Set aside money for transport, rides or any hut you arrange with a host."
+      },
+      "ur": {
+        "type": "ساحلی چہل قدمی",
+        "access": "دن کی روشنی میں نکلیں اور اسی رسائی کی جگہ تک واپسی کا وقت رکھیں۔",
+        "fee": "سواری، ساحلی تفریح یا میزبان سے طے شدہ جھونپڑی کے لیے الگ رقم رکھیں۔"
+      }
+    },
+    "worship": {
+      "en": {
+        "type": "Religious site",
+        "access": "Visit the exterior in daylight. Arrange entry with the people at the site and give services priority.",
+        "fee": "Plan a street-side visit first. Ask the local attendants about any visitor arrangements for the interior."
+      },
+      "ur": {
+        "type": "عبادت گاہ",
+        "access": "دن میں بیرونی منظر دیکھیں۔ اندر کا دورہ مقام کے منتظمین سے طے کریں اور عبادت کو ترجیح دیں۔",
+        "fee": "پہلے باہر کا پروگرام رکھیں۔ اندر کے دورے کے انتظام کے لیے مقامی منتظم سے پوچھیں۔"
+      }
+    },
+    "exterior": {
+      "en": {
+        "type": "Street-side architecture stop",
+        "access": "Use daylight for the façade and visit from a public pavement.",
+        "fee": "The suggested walk uses public pavements and needs no sightseeing ticket."
+      },
+      "ur": {
+        "type": "سڑک کنارے تعمیراتی پڑاؤ",
+        "access": "سامنے کا رخ دن کی روشنی میں عوامی فٹ پاتھ سے دیکھیں۔",
+        "fee": "تجویز کردہ سیر عوامی فٹ پاتھ سے ہے اور اس کے لیے سیاحتی ٹکٹ درکار نہیں۔"
+      }
+    },
+    "performance": {
+      "en": {
+        "type": "Historic performance venue",
+        "access": "Use the time and entrance on the performance listing. For architecture alone, make a daylight street-side stop.",
+        "fee": "Use the event listing to book the performance you want. An exterior stop from the pavement needs no event ticket."
+      },
+      "ur": {
+        "type": "تاریخی فنون گاہ",
+        "access": "پرفارمنس کے اعلان کا وقت اور دروازہ لیں۔ صرف تعمیر دیکھنے کے لیے دن میں سڑک کنارے رکیں۔",
+        "fee": "مطلوبہ پرفارمنس کا ٹکٹ تقریب کے اعلان سے لیں۔ فٹ پاتھ سے بیرونی منظر کے لیے تقریب کا ٹکٹ نہیں چاہیے۔"
+      }
+    },
+    "rail": {
+      "en": {
+        "type": "Working railway station",
+        "access": "Make the building stop in daylight. If taking a train, plan around the departure printed on your ticket.",
+        "fee": "Use the public forecourt for the architecture stop. Buy a rail ticket separately for train travel."
+      },
+      "ur": {
+        "type": "فعال ریلوے اسٹیشن",
+        "access": "عمارت دن کی روشنی میں دیکھیں۔ ٹرین لینی ہو تو ٹکٹ پر درج روانگی کے حساب سے وقت رکھیں۔",
+        "fee": "عمارت عوامی صحن سے دیکھیں۔ ٹرین کے سفر کے لیے الگ ریلوے ٹکٹ لیں۔"
+      }
+    },
+    "heritage": {
+      "en": {
+        "type": "Protected historic cemetery",
+        "access": "Choose a daylight slot and leave time for the drive back to Karachi.",
+        "fee": "Set the round-trip fare with your driver and follow the visitor arrangements at the entrance."
+      },
+      "ur": {
+        "type": "محفوظ تاریخی قبرستان",
+        "access": "دن کی روشنی کا وقت چنیں اور کراچی واپسی کی گاڑی کے لیے وقت رکھیں۔",
+        "fee": "ڈرائیور سے آنے جانے کا کرایہ طے کریں اور دروازے پر زائرین کے انتظام کے مطابق داخل ہوں۔"
+      }
+    }
+  },
+  "stays": {
+    "central": {
+      "en": "Civil Lines or Saddar makes a useful base for the museum and architecture circuit. Choose a hotel on a road where a car can stop, then walk the busy last block.",
+      "ur": "عجائب گھروں اور تاریخی عمارتوں کے لیے سول لائنز یا صدر میں قیام مناسب ہے۔ ایسی سڑک پر ہوٹل چنیں جہاں گاڑی رک سکے، پھر آخری مصروف بلاک پیدل طے کریں۔"
+    },
+    "port": {
+      "en": "Stay in Saddar or near I. I. Chundrigar Road for a morning in the old city. Arrange door-to-door transfers, then walk the market lanes from a wider drop-off road.",
+      "ur": "پرانے شہر کی صبح کی سیر کے لیے صدر یا آئی آئی چندریگر روڈ کے پاس قیام رکھیں۔ سواری طے کریں، چوڑی سڑک پر اتریں اور بازار کی گلیاں پیدل دیکھیں۔"
+    },
+    "clifton": {
+      "en": "Clifton is convenient for pairing the beach and parks with the palace. Pick a hotel with an easy pickup point off Sea View Road if you are returning at sunset.",
+      "ur": "ساحل، باغ اور محل کو ایک سفر میں رکھنے کے لیے کلفٹن میں قیام آسان ہے۔ غروب کے وقت واپس آنا ہو تو سی ویو روڈ سے ذرا ہٹ کر آسان سواری والا ہوٹل چنیں۔"
+    },
+    "east": {
+      "en": "For two east-side stops, look near Shahrah-e-Faisal or Karsaz. An onward visit to the old city works better after the museum or park than as a detour between them.",
+      "ur": "مشرقی جانب کے دو پڑاؤ کے لیے شاہراہ فیصل یا کارساز کے پاس قیام دیکھیں۔ پرانے شہر کا دورہ عجائب گھر یا پارک کے بعد رکھیں۔"
+    },
+    "west": {
+      "en": "Treat the coast west of the harbour as a day outing. Stay in Clifton or central Karachi and arrange the return car before leaving for the beach or Manora.",
+      "ur": "بندرگاہ کے مغرب کا ساحل دن کی سیر کے لیے رکھیں۔ کلفٹن یا مرکزی کراچی میں ٹھہریں اور ساحل یا منوڑہ جانے سے پہلے واپسی کی گاڑی طے کریں۔"
+    }
+  },
+  "stayBySlug": {
+    "wazir-mansion": "port",
+    "sbp-museum": "port",
+    "burns-road": "port",
+    "denso-hall": "port",
+    "karachi-port-trust-building": "port",
+    "karachi-city-station": "port",
+    "kmc-building": "port",
+    "habib-bank-plaza": "port",
+    "swaminarayan-mandir": "port",
+    "mohatta-palace": "clifton",
+    "bagh-ibn-e-qasim": "clifton",
+    "clifton-beach": "clifton",
+    "masjid-e-tooba": "clifton",
+    "paf-museum": "east",
+    "maritime-museum": "east",
+    "karachi-safari-park": "east",
+    "hill-park": "east",
+    "chaukhandi-tombs": "east",
+    "varun-dev-temple": "west",
+    "sandspit-beach": "west",
+    "french-beach": "west"
+  }
+}

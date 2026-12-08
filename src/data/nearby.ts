@@ -59,7 +59,7 @@ export const relatedPlaces = (slug: string) => {
 export const featuredPlaces = ['quaid-e-azam-house', 'frere-hall', 'empress-market']
   .flatMap(slug => places.filter(place => place.slug === slug));
 
-export const information: Record<string, Partial<Record<'manager' | 'hours' | 'fees', Record<Locale, string>>> & {source?: string}> = {
+export const information: Record<string, Partial<Record<'manager' | 'hours' | 'fees', Record<Locale, string>>> & {source?: string; visitorSource?: string}> = {
   'mohatta-palace': {
     manager: {en: 'Mohatta Palace Museum', ur: 'موہٹہ پیلس عجائب گھر'},
     hours: {en: 'Tuesday to Sunday, 11 am–6 pm. Closed on Mondays. Check the museum’s notice for public holidays and Ramadan.', ur: 'منگل سے اتوار، صبح ۱۱ سے شام ۶ بجے تک۔ پیر کو بند۔ عام تعطیلات اور رمضان کے لیے عجائب گھر کا اعلان دیکھیں۔'},
@@ -68,9 +68,10 @@ export const information: Record<string, Partial<Record<'manager' | 'hours' | 'f
   },
   'paf-museum': {
     manager: {en: 'Pakistan Air Force Museum', ur: 'پاکستان فضائیہ کا عجائب گھر'},
-    hours: {en: 'Monday to Thursday, 9 am–9 pm. Friday, 3–10 pm. Saturday and Sunday, 9 am–10 pm.', ur: 'پیر سے جمعرات صبح ۹ سے رات ۹ بجے تک، جمعہ دوپہر ۳ سے رات ۱۰ بجے تک، ہفتہ اور اتوار صبح ۹ سے رات ۱۰ بجے تک۔'},
+    hours: {en: 'Monday to Thursday, 9 am–9:30 pm. Friday, 3–10:30 pm. Saturday and Sunday, 9 am–10:30 pm.', ur: 'پیر سے جمعرات صبح ۹ سے رات ۹:۳۰ بجے تک، جمعہ دوپہر ۳ سے رات ۱۰:۳۰ بجے تک، ہفتہ اور اتوار صبح ۹ سے رات ۱۰:۳۰ بجے تک۔'},
     fees: {en: 'The museum lists PKR 150 for adults and PKR 50 for children ages 3–12. Parking is priced separately.', ur: 'عجائب گھر کے مطابق بڑوں کے لیے ۱۵۰ اور ۳ سے ۱۲ سال کے بچوں کے لیے ۵۰ روپے ہیں۔ پارکنگ کی فیس الگ ہے۔'},
     source: 'https://www.pafmuseum.com.pk/museum-map/',
+    visitorSource: 'https://www.pafmuseum.com.pk/',
   },
   'magnifiscience-centre': {
     manager: {en: 'The Dawood Foundation', ur: 'دی داؤد فاؤنڈیشن'},
@@ -78,9 +79,32 @@ export const information: Record<string, Partial<Record<'manager' | 'hours' | 'f
     fees: {en: 'Limited pass from PKR 800 and full building pass from PKR 1,300 on weekdays. Weekend prices differ.', ur: 'عام دنوں میں محدود پاس ۸۰۰ روپے اور پوری عمارت کا پاس ۱،۳۰۰ روپے سے شروع ہوتا ہے۔ ہفتہ اور اتوار کے نرخ الگ ہیں۔'},
     source: 'https://www.magnifiscience.org/visit-info/',
   },
+  'karachi-zoo': {
+    hours: {en: "Daily, 8 am–8 pm. Wednesdays are reserved for women and children.", ur: "روزانہ صبح ۸ سے رات ۸ بجے تک۔ بدھ خواتین اور بچوں کے لیے مخصوص ہے۔"},
+    fees: {en: "Admission PKR 30.", ur: "داخلہ ۳۰ روپے۔"},
+    source: 'https://karachizoo.gov.pk/contact/',
+  },
+  'national-museum': {
+    hours: {en: "Closed Wednesday. Summer 8 am–7 pm. Winter 9 am–6 pm.", ur: "بدھ بند۔ گرمیوں میں صبح ۸ سے شام ۷ بجے تک۔ سردیوں میں صبح ۹ سے شام ۶ بجے تک۔"},
+    fees: {en: "Pakistani adults PKR 20, children ages 6–12 PKR 10, international visitors PKR 300. Pay cash at the gate.", ur: "پاکستانی بڑوں کے لیے ۲۰ روپے، ۶ سے ۱۲ سال کے بچوں کے لیے ۱۰ روپے اور غیرملکی زائرین کے لیے ۳۰۰ روپے۔ دروازے پر نقد ادائیگی کریں۔"},
+    source: 'https://doam.gov.pk/public/heritage-sites/792',
+    visitorSource: 'https://iconotheca.com/museums/national-museum-of-pakistan/',
+  },
   'tdf-ghar': {manager: {en: 'The Dawood Foundation', ur: 'دی داؤد فاؤنڈیشن'}, source: 'https://www.dawoodfoundation.org/'},
-  'sbp-museum': {manager: {en: 'State Bank of Pakistan', ur: 'اسٹیٹ بینک آف پاکستان'}, source: 'https://www.sbp.org.pk/Museum/'},
-  'maritime-museum': {manager: {en: 'Pakistan Navy', ur: 'پاکستان بحریہ'}, source: 'https://www.pakistanmaritimemuseum.com/'},
+  'sbp-museum': {
+    manager: {en: "State Bank of Pakistan", ur: "اسٹیٹ بینک آف پاکستان"},
+    hours: {en: "Monday to Saturday, 9:30 am–5 pm. Lunch break 1:30–2:30 pm.", ur: "پیر سے ہفتہ صبح ۹:۳۰ سے شام ۵ بجے تک۔ دوپہر کا وقفہ ۱:۳۰ سے ۲:۳۰ بجے تک۔"},
+    fees: {en: "Free admission and guided tours.", ur: "داخلہ اور رہنمائی والا دورہ مفت ہے۔"},
+    source: 'https://www.sbp.org.pk/Museum/',
+    visitorSource: 'https://www.sbp.org.pk/museum',
+  },
+  'maritime-museum': {
+    manager: {en: "Pakistan Navy", ur: "پاکستان بحریہ"},
+    hours: {en: "Monday to Friday, 9 am–10 pm. Saturday and Sunday, 9 am–11 pm.", ur: "پیر سے جمعہ صبح ۹ سے رات ۱۰ بجے تک۔ ہفتہ اور اتوار صبح ۹ سے رات ۱۱ بجے تک۔"},
+    fees: {en: "Adults PKR 100, children ages 3–11 PKR 50. Submarine entry PKR 50 separately.", ur: "بڑوں کے لیے ۱۰۰ روپے، ۳ سے ۱۱ سال کے بچوں کے لیے ۵۰ روپے۔ آبدوز کا الگ ٹکٹ ۵۰ روپے۔"},
+    source: 'https://www.pakistanmaritimemuseum.com/',
+    visitorSource: 'https://pmm.com.pk/visitor-guidelines/',
+  },
   'hindu-gymkhana': {manager: {en: 'National Academy of Performing Arts operates the venue.', ur: 'اس مقام کو نیشنل اکیڈمی آف پرفارمنگ آرٹس استعمال کرتی ہے۔'}, source: 'https://napa.org.pk/'},
   'karachi-port-trust-building': {manager: {en: 'Karachi Port Trust', ur: 'کراچی پورٹ ٹرسٹ'}, source: 'https://kpt.gov.pk/'},
   'kmc-building': {manager: {en: 'Karachi Metropolitan Corporation', ur: 'بلدیہ عظمیٰ کراچی'}, source: 'https://www.kmc.gos.pk/'},
