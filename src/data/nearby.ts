@@ -32,9 +32,64 @@ const mapDestinations: Record<string, string> = {
   'french-beach': 'French Beach, between Hawke’s Bay and Paradise Point',
 };
 
-export const mapUrl = (place: Place) => {
+// Place links were matched against the attraction name and Karachi address.
+const mapPlaceIds: Record<string, string> = {
+  'bagh-ibn-e-qasim': 'ChIJv73nAgA9sz4RN5q3u1gTKbg',
+  'burns-road': 'ChIJMxJ7cw8_sz4RMmhDyMZNYRM',
+  'chaukhandi-tombs': 'ChIJq-XURF0xsz4RLUoa3SDGjwU',
+  'clifton-beach': 'ChIJUYd3qA09sz4RNZ8qTD0GZvQ',
+  'denso-hall': 'ChIJfbkAEgQ-sz4RY_Q0XHZ6UXg',
+  'empress-market': 'ChIJlXVJbG4-sz4RCLLWQzwKV2A',
+  'french-beach': 'ChIJe-h6qnMSsz4RBwhVMghM0Q8',
+  'frere-hall': 'ChIJe01bS9g9sz4Rbwn4ZiMC3jc',
+  'hill-park': 'ChIJ_eBojb0-sz4Ri6Qs9OoeS38',
+  'hindu-gymkhana': 'ChIJ6eYnPws-sz4RDVewUbvhhRA',
+  'karachi-city-station': 'ChIJobd9j_k_sz4RP9DZ1sB8b74',
+  'karachi-port-trust-building': 'ChIJ0ejvnP4Vsz4RiBP17nGXEx4',
+  'karachi-safari-park': 'ChIJ6axZEMQ4sz4RsgQh-Efo9lk',
+  'karachi-zoo': 'ChIJeRaVZgA_sz4RbIPtCoXlZ4g',
+  'kmc-building': 'ChIJAQAQ4gQ-sz4RN4rpnS_KtEY',
+  'magnifiscience-centre': 'ChIJFz1QFvc_sz4RCn8K3zfYXv4',
+  'maritime-museum': 'ChIJy7pblcs-sz4R-u0pGTfibbk',
+  'masjid-e-tooba': 'ChIJWdMbJS48sz4R46eQGQFZT-U',
+  'mohatta-palace': 'ChIJ-YKZEaU9sz4RstZuPwjWC8E',
+  'national-museum': 'ChIJW9Y_8gs-sz4RssxqSPWnQrI',
+  'paf-museum': 'ChIJI5I4mFI5sz4RYD8z8WZMOfI',
+  'quaid-e-azam-house': 'ChIJhzdvPdg9sz4RYUscq-dVwTg',
+  'sandspit-beach': 'ChIJhzxXVRwUsz4ReOGKHZVANcY',
+  'sbp-museum': 'ChIJpV0O2wE-sz4RCzHGypCUpkE',
+  'sindh-high-court': 'ChIJuzae2Qw-sz4RnaOC6zEXoEk',
+  'st-andrews-church': 'ChIJ4Qy_kG0-sz4RBlvfg9Fy-XY',
+  'st-patricks-cathedral': 'ChIJi1MdAHA-sz4R4HaDpwEpm5M',
+  'varun-dev-temple': 'ChIJPaVl4koWsz4RtcoHDB6Mc6I',
+  'wazir-mansion': 'ChIJbTNnuPgVsz4R4f49QL8SUFc',
+};
+
+const mapListingUrls: Record<string, string> = {
+  'habib-bank-plaza': 'https://www.google.com/maps?cid=14689099054919987298',
+};
+
+// These pins point to the site or arrival area. Reviews still use the named search.
+const mapArrivalPins: Record<string, string> = {
+  'karachi-cantt-station': '24.843871,67.041231',
+  'panchmukhi-hanuman-temple': '24.876477,67.032410',
+  'swaminarayan-mandir': '24.854371,67.007958',
+};
+
+export const reviewMapUrl = (place: Place) => {
+  const listing = mapListingUrls[place.slug];
+  if (listing) return listing;
+
   const destination = mapDestinations[place.slug] ?? `${place.en.name}, ${place.en.address}`;
-  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${destination}, Karachi, Pakistan`);
+  const params = new URLSearchParams({ api: '1', query: `${destination}, Karachi, Pakistan` });
+  const id = mapPlaceIds[place.slug];
+  if (id) params.set('query_place_id', id);
+  return `https://www.google.com/maps/search/?${params}`;
+};
+
+export const mapUrl = (place: Place) => {
+  const pin = mapArrivalPins[place.slug];
+  return pin ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(pin)}` : reviewMapUrl(place);
 };
 
 const nearbyGroups = [

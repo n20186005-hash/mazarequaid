@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import practicalData from '../data/karachi-practical.json';
-import { information, mapUrl, nearbyPath, ratings, relatedPlaces, visitDetails, type Locale, type Place } from '../data/nearby';
+import { information, mapUrl, nearbyPath, ratings, relatedPlaces, reviewMapUrl, visitDetails, type Locale, type Place } from '../data/nearby';
 const { locale, place } = Astro.props as { locale: Locale; place: Place };
 const en = locale === 'en';
 const entry = place[locale];
 const map = mapUrl(place);
+const reviewsMap = reviewMapUrl(place);
 const info = information[place.slug];
 const visit = visitDetails[place.slug];
 const copy = visit[locale];
@@ -134,7 +135,7 @@ const next = nearby[0];
     {next && <p class="mt-2">{section.pairing} · <a class="underline" href={nearbyPath(locale, next.slug)}>{next[locale].name}</a></p>}
     <h3 id="visitor-reviews" class="mt-7 text-xl font-bold">{labels.reviews}</h3>
     {rating && <p class="mt-3 leading-9"><bdi dir="ltr" class="font-bold">{rating.score.toFixed(1)} / 5</bdi> · {reviewCount} {en ? 'reviews' : 'آرا'} · <a class="underline" href={rating.source}>{ratingLabel}</a></p>}
-    <p class="mt-3 leading-9"><a class="underline" href={map}>{en ? 'Read reviews on the place’s Google Maps listing' : 'اس مقام کی گوگل میپس فہرست پر زائرین کی آرا پڑھیں'} ↗</a></p>
+    <p class="mt-3 leading-9"><a class="underline" href={reviewsMap}>{en ? 'Find this place and its reviews on Google Maps' : 'گوگل میپس پر یہ مقام اور زائرین کی آرا تلاش کریں'} ↗</a></p>
     <h3 class="mt-7 text-xl font-bold">{labels.map}</h3><p class="mt-3 leading-9">{entry.address} · <a class="underline" href={map}>{mapLabel}</a></p>
   </section>
   <section class="bg-[#e7f0ea] py-12">
