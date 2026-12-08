@@ -1,0 +1,728 @@
+[
+  {
+    "slug": "frere-hall",
+    "minutes": 45,
+    "en": {
+      "name": "Frere Hall",
+      "address": "Civil Lines, Fatima Jinnah Road",
+      "intro": "Start in the gardens to read the pointed arches and stone tower together. Inside, look up for Sadequain’s mural if the gallery is open.",
+      "travel": "Ask your driver for the garden entrance on Fatima Jinnah Road; the hall is set back from the street."
+    },
+    "ur": {
+      "name": "فریئر ہال",
+      "address": "سول لائنز، فاطمہ جناح روڈ",
+      "intro": "باغ سے آغاز کریں تاکہ نوک دار محرابیں اور پتھریلا برج ایک ساتھ دکھائی دیں۔ گیلری کھلی ہو تو صادقین کی چھت کی مصوری دیکھیں۔",
+      "travel": "ڈرائیور سے فاطمہ جناح روڈ پر باغ کے دروازے پر اتارنے کو کہیں؛ عمارت سڑک سے ہٹ کر ہے۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Frere_Hall_Karachi._Pakistan.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "source": "https://en.wikipedia.org/wiki/Frere_Hall"
+  },
+  {
+    "slug": "mohatta-palace",
+    "minutes": 75,
+    "en": {
+      "name": "Mohatta Palace",
+      "address": "7 Hatim Alvi Road, Clifton",
+      "intro": "Notice the contrast between pink and yellow stone around the arched windows, then choose an exhibition to see inside this former residence.",
+      "travel": "Set your drop-off to Hatim Alvi Road. The museum lists buses and minibuses alongside walking directions from Do Talwar."
+    },
+    "ur": {
+      "name": "موہٹہ پیلس",
+      "address": "۷ حاتم علوی روڈ، کلفٹن",
+      "intro": "محرابی کھڑکیوں کے گرد گلابی اور زرد پتھر کا فرق دیکھیں، پھر اس سابقہ رہائش گاہ کے اندر کوئی نمائش چنیں۔",
+      "travel": "حاتم علوی روڈ پر اتریں۔ عجائب گھر بسوں اور منی بسوں کے ساتھ دو تلوار سے پیدل راستہ بھی بتاتا ہے۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img17_Mohatta_Palace.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikipedia.org/wiki/Mohatta_Palace"
+  },
+  {
+    "slug": "quaid-e-azam-house",
+    "minutes": 45,
+    "en": {
+      "name": "Quaid-e-Azam House",
+      "address": "Fatima Jinnah Road, Civil Lines",
+      "intro": "At Flagstaff House, start with the verandas and then look for personal belongings and furniture associated with Jinnah in the museum rooms.",
+      "travel": "Navigate to Flagstaff House on Fatima Jinnah Road. From the mausoleum, ask for the house museum in Civil Lines."
+    },
+    "ur": {
+      "name": "قائد اعظم ہاؤس",
+      "address": "فاطمہ جناح روڈ، سول لائنز",
+      "intro": "فلیگ اسٹاف ہاؤس کے برآمدوں سے شروع کریں، پھر عجائب گھر کے کمروں میں جناح سے وابستہ ذاتی اشیا اور فرنیچر دیکھیں۔",
+      "travel": "فاطمہ جناح روڈ پر فلیگ اسٹاف ہاؤس کا راستہ لیں۔ مزار سے نکلتے وقت سول لائنز کے گھر والے عجائب گھر کا نام لیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Quaid_E_Azam_House_and_the_Pakistani_Flag.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "source": "https://en.wikipedia.org/wiki/Quaid-e-Azam_House"
+  },
+  {
+    "slug": "wazir-mansion",
+    "minutes": 40,
+    "en": {
+      "name": "Wazir Mansion",
+      "address": "Newnham Road, Kharadar",
+      "intro": "This house museum presents Jinnah’s early life. Step back in the lane to see how the building fits into Kharadar’s closely packed streets.",
+      "travel": "Use Newnham Road for the final approach and leave time to finish on foot through Kharadar."
+    },
+    "ur": {
+      "name": "وزیر مینشن",
+      "address": "نیونہم روڈ، کھارادر",
+      "intro": "یہ گھر نما عجائب گھر جناح کی ابتدائی زندگی دکھاتا ہے۔ گلی میں ذرا پیچھے ہٹ کر دیکھیں کہ عمارت کھارادر کی گنجان گلیوں میں کیسے گھری ہے۔",
+      "travel": "آخری حصے کے لیے نیونہم روڈ لیں اور کھارادر کے اندر پیدل چلنے کے لیے وقت رکھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Quaid-e-Azam_Muhammad_Ali_Jinnah_Birth_Place_exterior.JPG",
+      "width": 960,
+      "height": 640
+    },
+    "source": "https://en.wikipedia.org/wiki/Wazir_Mansion"
+  },
+  {
+    "slug": "national-museum",
+    "minutes": 90,
+    "en": {
+      "name": "National Museum of Pakistan",
+      "address": "Burns Garden, Dr Ziauddin Ahmed Road",
+      "intro": "Begin with Indus Valley objects, then compare their materials and forms with the Gandhara sculpture and coin displays.",
+      "travel": "Search for the museum at Burns Garden on Dr Ziauddin Ahmed Road. Use the museum entrance as the meeting point."
+    },
+    "ur": {
+      "name": "پاکستان کا قومی عجائب گھر",
+      "address": "برنس گارڈن، ڈاکٹر ضیاء الدین احمد روڈ",
+      "intro": "وادیٔ سندھ کے نوادرات سے شروع کریں، پھر ان کے مواد اور شکلوں کا گندھارا کے مجسموں اور سکوں سے موازنہ کریں۔",
+      "travel": "ڈاکٹر ضیاء الدین احمد روڈ پر برنس گارڈن کا عجائب گھر تلاش کریں۔ ملاقات کے لیے عجائب گھر کا دروازہ طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img32_National_Museum.jpg",
+      "width": 250,
+      "height": 141
+    },
+    "source": "https://en.wikivoyage.org/wiki/Karachi"
+  },
+  {
+    "slug": "paf-museum",
+    "minutes": 90,
+    "en": {
+      "name": "Pakistan Air Force Museum",
+      "address": "Shahrah-e-Faisal, near Karsaz",
+      "intro": "Walk the outdoor aircraft displays first and compare the wings and intakes from the public path. Save time for the Archives Gallery.",
+      "travel": "Use the museum entrance near Karsaz on Shahrah-e-Faisal. Check the museum’s entry rules for your group before leaving."
+    },
+    "ur": {
+      "name": "پاکستان فضائیہ کا عجائب گھر",
+      "address": "شاہراہ فیصل، کارساز کے قریب",
+      "intro": "پہلے کھلے میدان میں طیارے دیکھیں اور عام راستے سے ان کے پروں اور ہوا کے دہانوں کا فرق دیکھیں۔ دستاویزی گیلری کے لیے بھی وقت رکھیں۔",
+      "travel": "شاہراہ فیصل پر کارساز کے قریب عجائب گھر کا دروازہ لیں۔ نکلنے سے پہلے اپنے گروپ کے لیے داخلے کے قواعد پڑھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PAF_Museum_Karachi%2C_Pakistan_06.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikipedia.org/wiki/Pakistan_Air_Force_Museum"
+  },
+  {
+    "slug": "maritime-museum",
+    "minutes": 100,
+    "en": {
+      "name": "Pakistan Maritime Museum",
+      "address": "Habib Ibrahim Rahimtoola Road, Karsaz",
+      "intro": "See the submarine from the outdoor grounds and look for the galleries on navigation and naval history. The exterior gives a clear sense of the vessel’s scale.",
+      "travel": "Ask for the Maritime Museum gate on Habib Ibrahim Rahimtoola Road; it has a separate entrance from the PAF Museum."
+    },
+    "ur": {
+      "name": "پاکستان بحری عجائب گھر",
+      "address": "حبیب ابراہیم رحمت اللہ روڈ، کارساز",
+      "intro": "باہر کے میدان سے آبدوز دیکھیں، پھر جہاز رانی اور بحری تاریخ کی گیلریاں تلاش کریں۔ باہر سے آبدوز کے حجم کا واضح اندازہ ہوتا ہے۔",
+      "travel": "حبیب ابراہیم رحمت اللہ روڈ پر بحری عجائب گھر کے دروازے پر اتریں۔ فضائیہ کے عجائب گھر کا داخلہ الگ ہے۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Pakistan_Maritime_Museum%2C_Karachi%2C_Pakistan_3.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikipedia.org/wiki/Pakistan_Maritime_Museum"
+  },
+  {
+    "slug": "sbp-museum",
+    "minutes": 65,
+    "en": {
+      "name": "State Bank of Pakistan Museum & Art Gallery",
+      "address": "I. I. Chundrigar Road, Saddar",
+      "intro": "Take time with the coins and banknotes, comparing symbols, scripts and materials across periods. Look for the art gallery after the currency exhibits.",
+      "travel": "Navigate to the visitor museum on I. I. Chundrigar Road and ask about visitor identification at the museum entrance."
+    },
+    "ur": {
+      "name": "اسٹیٹ بینک کا عجائب گھر اور فن گیلری",
+      "address": "آئی آئی چندریگر روڈ، صدر",
+      "intro": "سکوں اور نوٹوں کو غور سے دیکھیں اور مختلف ادوار کی علامتوں، رسم الخط اور مواد کا موازنہ کریں۔ زرِ مبادلہ کی نمائش کے بعد فن گیلری دیکھیں۔",
+      "travel": "آئی آئی چندریگر روڈ پر عجائب گھر جائیں اور داخلے پر زائرین کی شناخت کی ضرورت معلوم کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Old_building_of_State_Bank_of_Pakistan%2C_Now_its_known_as_State_Bank_Museum.jpg",
+      "width": 960,
+      "height": 532
+    },
+    "source": "https://en.wikipedia.org/wiki/State_Bank_of_Pakistan_Museum_&_Art_Gallery"
+  },
+  {
+    "slug": "magnifiscience-centre",
+    "minutes": 120,
+    "en": {
+      "name": "MagnifiScience Centre",
+      "address": "Railway Quarter, off I. I. Chundrigar Road",
+      "intro": "Allow children time to repeat the hands-on experiments. Check which floors your pass covers before heading upstairs.",
+      "travel": "Set the destination to the science centre in the Railway Quarter, and use the venue’s directions for the final approach."
+    },
+    "ur": {
+      "name": "میگنیفائی سائنس سینٹر",
+      "address": "ریلوے کوارٹر، آئی آئی چندریگر روڈ سے متصل",
+      "intro": "بچوں کو عملی تجربات دہرانے کا وقت دیں۔ اوپر جانے سے پہلے دیکھیں کہ آپ کے پاس میں کون سی منزلیں شامل ہیں۔",
+      "travel": "منزل ریلوے کوارٹر کا سائنس سینٹر رکھیں اور آخری حصے کے لیے مرکز کی اپنی ہدایات دیکھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:MSC_building_night.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "source": "https://en.wikipedia.org/wiki/MagnifiScience_Centre"
+  },
+  {
+    "slug": "empress-market",
+    "minutes": 50,
+    "en": {
+      "name": "Empress Market",
+      "address": "Preedy Street, Saddar",
+      "intro": "Start with the central clock tower, then walk one market aisle to see how the old hall functions as a working bazaar.",
+      "travel": "Get out clear of the market frontage, then approach Preedy Street on foot through Saddar."
+    },
+    "ur": {
+      "name": "ایمپریس مارکیٹ",
+      "address": "پریڈی اسٹریٹ، صدر",
+      "intro": "مرکزی گھڑی والے برج سے شروع کریں، پھر بازار کی ایک راہداری سے گزر کر دیکھیں کہ یہ پرانا ہال آج کیسے استعمال ہوتا ہے۔",
+      "travel": "گاڑی بازار کے سامنے کی بھیڑ سے ہٹ کر چھوڑیں، پھر صدر سے پریڈی اسٹریٹ تک پیدل جائیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img36_Empress_Market.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "source": "https://en.wikipedia.org/wiki/Empress_Market"
+  },
+  {
+    "slug": "burns-road",
+    "minutes": 70,
+    "en": {
+      "name": "Burns Road",
+      "address": "Burns Road food street, Saddar",
+      "intro": "Choose a main dish at one shop and save room for a separate sweet stop. Read the storefront signs before settling on a place.",
+      "travel": "Set a pickup near the edge of the food street and walk the final stretch where the road is busy."
+    },
+    "ur": {
+      "name": "برنس روڈ",
+      "address": "برنس روڈ فوڈ اسٹریٹ، صدر",
+      "intro": "ایک دکان پر اصل کھانا چنیں اور مٹھائی کے لیے الگ جگہ رکھیں۔ بیٹھنے سے پہلے دکانوں کے بورڈ اور مینو دیکھیں۔",
+      "travel": "فوڈ اسٹریٹ کے کنارے واپسی کی سواری طے کریں اور مصروف آخری حصہ پیدل چلیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Fresco_Chowk_BarnceRoad_-_panoramio.jpg",
+      "width": 960,
+      "height": 673
+    },
+    "source": "https://en.wikipedia.org/wiki/Burns_Road"
+  },
+  {
+    "slug": "karachi-zoo",
+    "minutes": 90,
+    "en": {
+      "name": "Karachi Zoo",
+      "address": "Garden East, Nishtar Road",
+      "intro": "Start with the paths and shaded pauses around the historic garden. Pick a short circuit with children and leave space at enclosure railings.",
+      "travel": "Use the zoo’s Nishtar Road pin in Garden East and confirm the gate with your driver."
+    },
+    "ur": {
+      "name": "کراچی چڑیا گھر",
+      "address": "گارڈن ایسٹ، نشتر روڈ",
+      "intro": "تاریخی باغ کے راستوں سے آغاز کریں اور سایہ دار جگہوں پر رکیں۔ بچوں کے ساتھ مختصر چکر لیں اور جانوروں کے باڑوں کی ریلنگ پر جگہ چھوڑیں۔",
+      "travel": "گارڈن ایسٹ میں نشتر روڈ پر چڑیا گھر کا مقام کھولیں اور ڈرائیور سے دروازہ طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img86_Zoo_gate.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "source": "https://en.wikipedia.org/wiki/Karachi_Zoo"
+  },
+  {
+    "slug": "bagh-ibn-e-qasim",
+    "minutes": 45,
+    "en": {
+      "name": "Bagh Ibn-e-Qasim",
+      "address": "Block 3, Clifton",
+      "intro": "The long garden axes make an easy walking loop. Look back along a central path to see the terraces and lawns in perspective.",
+      "travel": "Ask for a park gate in Clifton rather than Sea View, and make your return pickup at the same gate."
+    },
+    "ur": {
+      "name": "باغ ابنِ قاسم",
+      "address": "بلاک ۳، کلفٹن",
+      "intro": "باغ کے لمبے راستوں پر آرام سے چکر لگائیں۔ مرکزی راہ سے پیچھے مڑ کر دیکھیں تو سبزہ اور مختلف سطحیں ایک ساتھ دکھائی دیتی ہیں۔",
+      "travel": "سی ویو کے بجائے کلفٹن میں باغ کے کسی دروازے کا نام لیں اور واپسی وہیں سے طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Bagh-e-Qasim_Karachi.jpg",
+      "width": 960,
+      "height": 638
+    },
+    "source": "https://en.wikivoyage.org/wiki/Karachi"
+  },
+  {
+    "slug": "clifton-beach",
+    "minutes": 45,
+    "en": {
+      "name": "Clifton Beach, Karachi",
+      "address": "Sea View Road, Clifton",
+      "intro": "Walk the promenade for the broad Arabian Sea horizon. Observe the shoreline from the paved side when surf or wind picks up.",
+      "travel": "Use the Sea View Road pin and choose a promenade meeting point for your return ride."
+    },
+    "ur": {
+      "name": "کلفٹن ساحل، سی ویو",
+      "address": "سی ویو روڈ، کلفٹن",
+      "intro": "بحیرۂ عرب کا کھلا افق دیکھنے کے لیے ساحلی چہل قدمی کریں۔ لہریں یا ہوا تیز ہو تو پختہ راستے ہی سے ساحل دیکھیں۔",
+      "travel": "سی ویو روڈ کا مقام استعمال کریں اور واپسی کی سواری کے لیے ساحلی راستے پر کوئی واضح جگہ چنیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img11_Clifton_Beach.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikivoyage.org/wiki/Karachi"
+  },
+  {
+    "slug": "masjid-e-tooba",
+    "minutes": 30,
+    "en": {
+      "name": "Masjid-e-Tooba",
+      "address": "DHA Phase 2, Karachi",
+      "intro": "Stand back from the entrance to take in the large single dome and the slender minaret together. Give prayer arrivals priority.",
+      "travel": "Ask for the mosque in DHA Phase 2. Use the public approach and follow staff guidance for access."
+    },
+    "ur": {
+      "name": "مسجد طوبیٰ",
+      "address": "ڈی ایچ اے فیز ۲، کراچی",
+      "intro": "دروازے سے پیچھے کھڑے ہو کر ایک بڑے گنبد اور باریک مینار کو ساتھ دیکھیں۔ نماز کے لیے آنے والوں کو پہلے گزرنے دیں۔",
+      "travel": "ڈی ایچ اے فیز ۲ کی مسجد کا رخ کریں۔ عوامی راستے سے آئیں اور داخلے کے لیے عملے کی ہدایت مانیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img57_Tooba_Mosque.jpg",
+      "width": 960,
+      "height": 480
+    },
+    "source": "https://en.wikipedia.org/wiki/Masjid-e-Tooba"
+  },
+  {
+    "slug": "st-patricks-cathedral",
+    "minutes": 30,
+    "en": {
+      "name": "St. Patrick's Cathedral, Karachi",
+      "address": "Shahrah-e-Iraq, Saddar",
+      "intro": "Look for the pointed Gothic openings, twin towers and the forecourt monument. Arrange any interior visit around church services.",
+      "travel": "Use the Shahrah-e-Iraq entrance in Saddar and leave the forecourt clear for parish traffic."
+    },
+    "ur": {
+      "name": "سینٹ پیٹرک کیتھیڈرل",
+      "address": "شاہراہ عراق، صدر",
+      "intro": "نوک دار گوتھک روشن دان، دونوں برج اور صحن کی یادگار دیکھیں۔ اندر جانے کا وقت چرچ کی عبادت کے مطابق رکھیں۔",
+      "travel": "صدر میں شاہراہ عراق والا دروازہ لیں اور گرجا گھر آنے والوں کے لیے صحن کا راستہ کھلا رکھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img40_StPatrick_Cathedral.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "source": "https://en.wikipedia.org/wiki/St._Patrick's_Cathedral,_Karachi"
+  },
+  {
+    "slug": "st-andrews-church",
+    "minutes": 25,
+    "en": {
+      "name": "St. Andrew's Church, Karachi",
+      "address": "Saddar, near Preedy Street",
+      "intro": "Also called the Scottish Kirk, this church is a short architectural stop. Look for its pointed windows and narrow tower from the public side.",
+      "travel": "Use the church’s Saddar pin and finish the approach on foot from Preedy Street."
+    },
+    "ur": {
+      "name": "سینٹ اینڈریوز چرچ",
+      "address": "صدر، پریڈی اسٹریٹ کے قریب",
+      "intro": "اس چرچ کو اسکاٹش کرک بھی کہتے ہیں۔ باہر عوامی جانب سے اس کی نوک دار کھڑکیاں اور باریک برج دیکھیں۔",
+      "travel": "صدر میں چرچ کا مقام کھولیں اور پریڈی اسٹریٹ سے آخری حصہ پیدل طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:St._Andrews_Church-2.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikipedia.org/wiki/St._Andrew's_Church,_Karachi"
+  },
+  {
+    "slug": "swaminarayan-mandir",
+    "minutes": 35,
+    "en": {
+      "name": "Shri Swaminarayan Mandir, Karachi",
+      "address": "M. A. Jinnah Road, Karachi",
+      "intro": "This Hindu temple is a living place of worship on a busy city road. Look for its decorated entrance and ask before photographing the courtyard.",
+      "travel": "Set the destination to Swaminarayan Mandir on M. A. Jinnah Road; agree on a legal drop-off outside the busy frontage."
+    },
+    "ur": {
+      "name": "شری سوامی نارائن مندر",
+      "address": "ایم اے جناح روڈ، کراچی",
+      "intro": "شہر کی مصروف سڑک پر واقع اس ہندو مندر میں اب بھی عبادت ہوتی ہے۔ آراستہ دروازہ دیکھیں اور صحن کی تصویر سے پہلے اجازت لیں۔",
+      "travel": "ایم اے جناح روڈ پر سوامی نارائن مندر کو منزل بنائیں اور مصروف دروازے سے ہٹ کر اتریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:SWAMI_NARAYAN_TEMPLE_HADDID_UDDIN_-_panoramio_-_Haddid_Uddin_%281%29.jpg",
+      "width": 250,
+      "height": 333
+    },
+    "source": "https://en.wikipedia.org/wiki/Shri_Swaminarayan_Mandir,_Karachi"
+  },
+  {
+    "slug": "panchmukhi-hanuman-temple",
+    "minutes": 30,
+    "en": {
+      "name": "Panchmukhi Hanuman Temple",
+      "address": "Soldiers Bazaar, Karachi",
+      "intro": "The name refers to Hanuman’s five-faced form. Approach quietly, ask where visitors may stand, and allow worship to set the pace.",
+      "travel": "Search for Panchmukhi Hanuman Mandir in Soldiers Bazaar and finish the lane approach on foot."
+    },
+    "ur": {
+      "name": "پنچ مکھی ہنومان مندر",
+      "address": "سولجر بازار، کراچی",
+      "intro": "نام ہنومان کی پانچ چہروں والی صورت کی طرف اشارہ کرتا ہے۔ خاموشی سے آئیں، زائرین کے کھڑے ہونے کی جگہ پوچھیں اور عبادت کے مطابق وقت رکھیں۔",
+      "travel": "سولجر بازار میں پنچ مکھی ہنومان مندر تلاش کریں اور آخری گلی پیدل طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Punchamukhi_Hanuman_Temple_1.jpg",
+      "width": 664,
+      "height": 760
+    },
+    "source": "https://en.wikipedia.org/wiki/Panchmukhi_Hanuman_Temple"
+  },
+  {
+    "slug": "denso-hall",
+    "minutes": 25,
+    "en": {
+      "name": "Denso Hall",
+      "address": "M. A. Jinnah Road, old Karachi",
+      "intro": "This former library is an exterior architecture stop. Look for the arched openings, carved edges and clock on the façade.",
+      "travel": "Approach the hall on foot from a legal drop-off on the old-city side of M. A. Jinnah Road."
+    },
+    "ur": {
+      "name": "ڈینسو ہال",
+      "address": "ایم اے جناح روڈ، پرانا کراچی",
+      "intro": "یہ سابقہ کتب خانہ باہر سے فنِ تعمیر دیکھنے کی جگہ ہے۔ محرابی کھڑکیاں، تراشیدہ کنارے اور سامنے کی گھڑی دیکھیں۔",
+      "travel": "ایم اے جناح روڈ کے پرانے شہر والے حصے میں مناسب جگہ اتر کر ہال تک پیدل جائیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:M_.A_Jinah_Road_Denso_Hall_-_panoramio.jpg",
+      "width": 611,
+      "height": 760
+    },
+    "source": "https://en.wikivoyage.org/wiki/Karachi"
+  },
+  {
+    "slug": "hindu-gymkhana",
+    "minutes": 35,
+    "en": {
+      "name": "Hindu Gymkhana, Karachi",
+      "address": "M. R. Kiyani Road, Civil Lines",
+      "intro": "The former club now houses the National Academy of Performing Arts. Look for the domed corner pavilions, or plan around a scheduled performance.",
+      "travel": "Ask for NAPA on M. R. Kiyani Road and use the academy’s event entrance instructions if attending a show."
+    },
+    "ur": {
+      "name": "ہندو جمخانہ",
+      "address": "ایم آر کیانی روڈ، سول لائنز",
+      "intro": "یہ سابقہ کلب اب نیشنل اکیڈمی آف پرفارمنگ آرٹس کا مسکن ہے۔ کونوں کی گنبد دار چھتریاں دیکھیں یا کسی طے شدہ پرفارمنس کے حساب سے آئیں۔",
+      "travel": "ایم آر کیانی روڈ پر ناپا کا نام لیں۔ شو دیکھنے جائیں تو اکیڈمی کی داخلے کی ہدایات پر عمل کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Hindu_Gymkhana_Karachi.jpeg",
+      "width": 960,
+      "height": 718
+    },
+    "source": "https://en.wikipedia.org/wiki/Hindu_Gymkhana,_Karachi"
+  },
+  {
+    "slug": "karachi-port-trust-building",
+    "minutes": 20,
+    "en": {
+      "name": "Karachi Port Trust Building",
+      "address": "Eduljee Dinshaw Road, Kharadar",
+      "intro": "Take in the curved façade and dome from the street. This is a working port administration building, so keep the entrance clear.",
+      "travel": "Use the headquarters pin on Eduljee Dinshaw Road rather than a cargo-terminal destination."
+    },
+    "ur": {
+      "name": "کراچی پورٹ ٹرسٹ کی عمارت",
+      "address": "ایڈلجی ڈنشا روڈ، کھارادر",
+      "intro": "خم دار سامنے کی دیوار اور گنبد سڑک سے دیکھیں۔ یہاں بندرگاہ کا انتظامی کام ہوتا ہے، اس لیے دروازہ کھلا چھوڑیں۔",
+      "travel": "کارگو ٹرمینل کے بجائے ایڈلجی ڈنشا روڈ پر مرکزی دفتر کا نقشہ استعمال کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Karachi_Port_Trust_%28KPT%29_Head_Office_Building_Karachi.jpg",
+      "width": 960,
+      "height": 556
+    },
+    "source": "https://en.wikipedia.org/wiki/Karachi_Port_Trust_Building"
+  },
+  {
+    "slug": "karachi-cantt-station",
+    "minutes": 25,
+    "en": {
+      "name": "Karachi Cantonment railway station",
+      "address": "Dr Daud Pota Road, Cantonment",
+      "intro": "Look at the stone station façade and covered arrival area before passenger traffic builds. Keep clear of boarding lines with luggage or a camera.",
+      "travel": "Use the passenger forecourt on Dr Daud Pota Road. If catching a train, check the station printed on your ticket."
+    },
+    "ur": {
+      "name": "کراچی کینٹ ریلوے اسٹیشن",
+      "address": "ڈاکٹر داؤد پوتا روڈ، کینٹ",
+      "intro": "مسافروں کا رش بڑھنے سے پہلے پتھریلا سامنے اور ڈھکی ہوئی آمدگاہ دیکھیں۔ سامان یا کیمرے کے ساتھ چڑھنے والوں کی قطار سے دور رہیں۔",
+      "travel": "ڈاکٹر داؤد پوتا روڈ پر مسافروں والا سامنے کا حصہ لیں۔ ٹرین لینی ہو تو ٹکٹ پر درج اسٹیشن پڑھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Karachi_cantt._station_full_facade.JPG",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikipedia.org/wiki/Karachi_Cantonment_railway_station"
+  },
+  {
+    "slug": "karachi-city-station",
+    "minutes": 25,
+    "en": {
+      "name": "Karachi City railway station",
+      "address": "I. I. Chundrigar Road, Railway Quarter",
+      "intro": "The City station is a separate stop from Cantonment. Take in the older railway frontage from public areas and keep platforms for passengers.",
+      "travel": "Search for Karachi City Railway Station in the Railway Quarter and allow time for traffic on Chundrigar Road."
+    },
+    "ur": {
+      "name": "کراچی سٹی ریلوے اسٹیشن",
+      "address": "آئی آئی چندریگر روڈ، ریلوے کوارٹر",
+      "intro": "سٹی اسٹیشن، کینٹ اسٹیشن سے الگ ہے۔ پرانا ریلوے سامنے عوامی حصے سے دیکھیں اور پلیٹ فارم مسافروں کے لیے چھوڑیں۔",
+      "travel": "ریلوے کوارٹر میں کراچی سٹی ریلوے اسٹیشن تلاش کریں اور چندریگر روڈ کی ٹریفک کے لیے وقت رکھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Karachi_asv2020-02_img19_City_Railway_Station.jpg",
+      "width": 960,
+      "height": 600
+    },
+    "source": "https://en.wikipedia.org/wiki/Karachi_City_railway_station"
+  },
+  {
+    "slug": "chaukhandi-tombs",
+    "minutes": 55,
+    "en": {
+      "name": "Chaukhandi tombs",
+      "address": "National Highway N-5, near Landhi",
+      "intro": "Walk slowly among the sandstone tombs to see differences in the carving, from geometric panels to personal emblems. Keep off the stonework.",
+      "travel": "Leave central Karachi by the National Highway and set the destination to the tombs near Landhi; arrange the return ride in advance."
+    },
+    "ur": {
+      "name": "چوکنڈی کے مقبرے",
+      "address": "نیشنل ہائی وے این ۵، لانڈھی کے قریب",
+      "intro": "ریتلے پتھر کے مقبروں کے درمیان آہستہ چلیں اور ہندسی خانوں سے ذاتی نشانات تک نقش کا فرق دیکھیں۔ پتھروں پر نہ چڑھیں۔",
+      "travel": "مرکزی کراچی سے نیشنل ہائی وے لیں اور لانڈھی کے قریب مقبروں کی منزل رکھیں۔ واپسی کی سواری پہلے طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:PK_Chaukhandi_Necropolis_near_Karachi_asv2020-02_img08.jpg",
+      "width": 250,
+      "height": 141
+    },
+    "source": "https://en.wikipedia.org/wiki/Chaukhandi_tombs"
+  },
+  {
+    "slug": "varun-dev-temple",
+    "minutes": 25,
+    "en": {
+      "name": "Varun Dev Temple",
+      "address": "Manora waterfront, Karachi Harbour",
+      "intro": "The temple’s tower makes a distinct silhouette beside the water. View the carved stone exterior from the public approach and ask before entering any enclosure.",
+      "travel": "Choose Shri Varun Dev Mandir on Manora in the map and follow permitted waterfront paths."
+    },
+    "ur": {
+      "name": "ورُن دیو مندر",
+      "address": "منوڑہ کا ساحلی کنارہ، کراچی بندرگاہ",
+      "intro": "مندر کا برج پانی کے کنارے الگ دکھائی دیتا ہے۔ عوامی راستے سے تراشیدہ پتھر دیکھیں اور احاطے میں داخل ہونے سے پہلے پوچھیں۔",
+      "travel": "نقشے میں منوڑہ کا شری ورُن دیو مندر چنیں اور ساحل کے اجازت یافتہ راستوں پر چلیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Varun_Dev_Mandir_Manora_Karachi.jpg",
+      "width": 250,
+      "height": 187
+    },
+    "source": "https://en.wikipedia.org/wiki/Varun_Dev_Temple"
+  },
+  {
+    "slug": "sandspit-beach",
+    "minutes": 45,
+    "en": {
+      "name": "Sandspit Beach",
+      "address": "Sandspit, west of Karachi Harbour",
+      "intro": "Walk the shore in daylight and give any marked turtle nesting area plenty of room. Frame the open water from dry sand.",
+      "travel": "Pin Sandspit Beach separately from Hawke’s Bay and arrange the round trip before leaving town."
+    },
+    "ur": {
+      "name": "سینڈز پٹ ساحل",
+      "address": "سینڈز پٹ، کراچی بندرگاہ کے مغرب میں",
+      "intro": "دن کی روشنی میں ساحل پر چلیں اور کچھوؤں کے نشان زدہ انڈے دینے کے حصوں سے فاصلہ رکھیں۔ خشک ریت سے کھلے پانی کا منظر لیں۔",
+      "travel": "ہاکس بے کے بجائے سینڈز پٹ ساحل کی منزل رکھیں اور شہر چھوڑنے سے پہلے آنے جانے کی سواری طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Sands_Pit_Beach%2C_Karachi.jpg",
+      "width": 960,
+      "height": 718
+    },
+    "source": "https://en.wikipedia.org/wiki/Sandspit_Beach"
+  },
+  {
+    "slug": "french-beach",
+    "minutes": 45,
+    "en": {
+      "name": "French Beach, Karachi",
+      "address": "Between Hawke’s Bay and Paradise Point",
+      "intro": "Rocky shore and small coastal huts define this stretch. Plan around confirmed access to a hut or designated entry, and keep footwear on near the rocks.",
+      "travel": "Set French Beach as the destination and confirm the entry point and return car before setting off."
+    },
+    "ur": {
+      "name": "فرینچ بیچ، کراچی",
+      "address": "ہاکس بے اور پیراڈائز پوائنٹ کے درمیان",
+      "intro": "چٹانی کنارہ اور چھوٹی ساحلی جھونپڑیاں اس حصے کی پہچان ہیں۔ جھونپڑی یا مقررہ راستے سے داخلہ پہلے طے کریں اور پتھروں کے پاس جوتے پہنے رکھیں۔",
+      "travel": "فرینچ بیچ کی منزل رکھیں اور روانگی سے پہلے داخلے اور واپسی کی گاڑی کا بندوبست کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:French_Beach_Karachi.jpg",
+      "width": 960,
+      "height": 660
+    },
+    "source": "https://en.wikipedia.org/wiki/French_Beach,_Karachi"
+  },
+  {
+    "slug": "karachi-safari-park",
+    "minutes": 70,
+    "en": {
+      "name": "Karachi Safari Park",
+      "address": "University Road, Gulshan-e-Iqbal",
+      "intro": "Use the landscaped paths to make a short family circuit, with time to pause around the lake where the public path allows.",
+      "travel": "Ask for the Safari Park entrance on University Road in Gulshan-e-Iqbal."
+    },
+    "ur": {
+      "name": "کراچی سفاری پارک",
+      "address": "یونیورسٹی روڈ، گلشن اقبال",
+      "intro": "باغیچہ نما راستوں پر خاندان کے ساتھ مختصر چکر لگائیں اور جہاں عوامی راستہ اجازت دے جھیل کے پاس رکیں۔",
+      "travel": "گلشن اقبال میں یونیورسٹی روڈ پر سفاری پارک کے دروازے کا نام لیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Safari_Park_Karachi_-_panoramio.jpg",
+      "width": 250,
+      "height": 187
+    },
+    "source": "https://en.wikipedia.org/wiki/Karachi_Safari_Park"
+  },
+  {
+    "slug": "hill-park",
+    "minutes": 45,
+    "en": {
+      "name": "Hill Park, Karachi",
+      "address": "PECHS, Karachi",
+      "intro": "Follow the rising park paths for a wider view over the surrounding neighborhood. Allow time for the climb and take the same way back if you prefer an easier route.",
+      "travel": "Ask for Hill Park in PECHS; set your return pickup at the park entrance rather than at the viewpoint."
+    },
+    "ur": {
+      "name": "ہل پارک، کراچی",
+      "address": "پی ای سی ایچ ایس، کراچی",
+      "intro": "اردگرد کے محلے کا کھلا منظر دیکھنے کے لیے پارک کی چڑھائی والے راستے لیں۔ چڑھنے کا وقت رکھیں اور آسانی کے لیے اسی راستے سے واپس آئیں۔",
+      "travel": "پی ای سی ایچ ایس کے ہل پارک کا نام لیں اور واپسی منظر والی جگہ کے بجائے پارک کے دروازے سے طے کریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Hill_Park_01%2C_Karachi%2C_Pakistan.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "source": "https://en.wikipedia.org/wiki/Hill_Park,_Karachi"
+  },
+  {
+    "slug": "kmc-building",
+    "minutes": 20,
+    "en": {
+      "name": "Karachi Metropolitan Corporation Building",
+      "address": "M. A. Jinnah Road, Karachi",
+      "intro": "Read the symmetrical municipal façade from the sidewalk, then look up for the clock tower and domed details.",
+      "travel": "Use the historic KMC Building pin on M. A. Jinnah Road and stop on a nearby side street."
+    },
+    "ur": {
+      "name": "بلدیہ عظمیٰ کراچی کی عمارت",
+      "address": "ایم اے جناح روڈ، کراچی",
+      "intro": "فٹ پاتھ سے بلدیہ کی متوازن سامنے والی دیوار دیکھیں، پھر نگاہ اٹھا کر گھڑی کے برج اور گنبدی جزئیات تلاش کریں۔",
+      "travel": "ایم اے جناح روڈ پر پرانی بلدیہ کی عمارت کا نقشہ کھولیں اور قریب کی بغلی سڑک پر اتریں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Karachi_Municipal_Corporation_%28KMC%29_Head_Office_at_M.A_Jinnah_Road_-_Photo_By_Aliraza_Khatri.jpg",
+      "width": 250,
+      "height": 164
+    },
+    "source": "https://en.wikipedia.org/wiki/Karachi_Metropolitan_Corporation_Building"
+  },
+  {
+    "slug": "habib-bank-plaza",
+    "minutes": 15,
+    "en": {
+      "name": "Habib Bank Plaza",
+      "address": "I. I. Chundrigar Road, Karachi",
+      "intro": "This office tower is a landmark of Karachi’s financial street. Step back on the public pavement to see its proportions above the older streetscape.",
+      "travel": "Use the HBL Plaza pin on I. I. Chundrigar Road and approach along the pavement."
+    },
+    "ur": {
+      "name": "حبیب بینک پلازہ",
+      "address": "آئی آئی چندریگر روڈ، کراچی",
+      "intro": "یہ دفتری برج کراچی کی مالیاتی سڑک کی نشانی ہے۔ عوامی فٹ پاتھ پر پیچھے ہٹ کر پرانی سڑک کے منظر سے اوپر اس کا تناسب دیکھیں۔",
+      "travel": "آئی آئی چندریگر روڈ پر ایچ بی ایل پلازہ کا مقام کھولیں اور فٹ پاتھ سے قریب جائیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Habib_Bank_Plaza_01.jpg",
+      "width": 507,
+      "height": 760
+    },
+    "source": "https://en.wikipedia.org/wiki/Habib_Bank_Plaza"
+  },
+  {
+    "slug": "sindh-high-court",
+    "minutes": 20,
+    "en": {
+      "name": "Sindh High Court",
+      "address": "Court Road, Karachi",
+      "intro": "View the working courthouse from public space, looking for the stone frontage and arcades. Follow security directions near the grounds.",
+      "travel": "Navigate to the High Court on Court Road and leave the court gate clear."
+    },
+    "ur": {
+      "name": "سندھ ہائی کورٹ",
+      "address": "کورٹ روڈ، کراچی",
+      "intro": "فعال عدالت کو عوامی جگہ سے دیکھیں اور پتھریلے سامنے اور محرابی راہداریوں پر توجہ دیں۔ احاطے کے قریب سکیورٹی ہدایات مانیں۔",
+      "travel": "کورٹ روڈ پر ہائی کورٹ کا راستہ لیں اور عدالت کا دروازہ کھلا رکھیں۔"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Sindh_High_Court.JPG",
+      "width": 960,
+      "height": 640
+    },
+    "source": "https://en.wikipedia.org/wiki/Sindh_High_Court"
+  }
+]

@@ -8,7 +8,7 @@ const siteUrl = process.env.PUBLIC_SITE_URL?.trim() || 'https://mazarequaid.com'
 export default defineConfig({
   site: siteUrl,
   output: 'server',
-  adapter: cloudflare({ configPath: "./wrangler.jsonc" }),
+  adapter: cloudflare({ configPath: "./wrangler.jsonc", prerenderEnvironment: "node" }),
   integrations: siteUrl
     ? [sitemap({ customPages:[siteUrl+'/',siteUrl+'/en/'], filter:url=>!/\/404(?:\/|\.html)?$/.test(new URL(url).pathname), i18n: { defaultLocale: 'ur', locales: { ur: 'ur-PK', en: 'en' } } })]
     : [],

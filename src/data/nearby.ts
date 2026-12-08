@@ -1,0 +1,71 @@
+import records from './karachi-places.json';
+
+export type Locale = 'ur' | 'en';
+export type Place = (typeof records)[number];
+
+export const places = records;
+export const nearbyPath = (locale: Locale, slug = '') =>
+  `${locale === 'en' ? '/en' : ''}/nearby/${slug ? slug + '/' : ''}`;
+export const mapUrl = (place: Place) =>
+  'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${place.en.name}, ${place.en.address}, Karachi, Pakistan`);
+
+export const information: Record<string, Partial<Record<'manager' | 'hours' | 'fees', Record<Locale, string>>> & {source?: string}> = {
+  'mohatta-palace': {
+    manager: {en: 'Mohatta Palace Museum', ur: 'موہٹہ پیلس عجائب گھر'},
+    hours: {en: 'Tuesday to Sunday, 11 am–6 pm. Closed on Mondays. Check the museum’s notice for public holidays and Ramadan.', ur: 'منگل سے اتوار، صبح ۱۱ سے شام ۶ بجے تک۔ پیر کو بند۔ عام تعطیلات اور رمضان کے لیے عجائب گھر کا اعلان دیکھیں۔'},
+    fees: {en: 'The museum lists PKR 30 for adults and free admission for seniors, school pupils and children under 12.', ur: 'عجائب گھر کے مطابق بڑوں کا ٹکٹ ۳۰ روپے ہے۔ بزرگوں، اسکول کے طلبہ اور ۱۲ سال سے کم عمر بچوں کا داخلہ مفت ہے۔'},
+    source: 'https://mohattapalacemuseum.com/Visite%20the%20Museum.html',
+  },
+  'paf-museum': {
+    manager: {en: 'Pakistan Air Force Museum', ur: 'پاکستان فضائیہ کا عجائب گھر'},
+    hours: {en: 'Monday to Thursday, 9 am–9 pm. Friday, 3–10 pm. Saturday and Sunday, 9 am–10 pm.', ur: 'پیر سے جمعرات صبح ۹ سے رات ۹ بجے تک، جمعہ دوپہر ۳ سے رات ۱۰ بجے تک، ہفتہ اور اتوار صبح ۹ سے رات ۱۰ بجے تک۔'},
+    fees: {en: 'The museum lists PKR 150 for adults and PKR 50 for children ages 3–12. Parking is priced separately.', ur: 'عجائب گھر کے مطابق بڑوں کے لیے ۱۵۰ اور ۳ سے ۱۲ سال کے بچوں کے لیے ۵۰ روپے ہیں۔ پارکنگ کی فیس الگ ہے۔'},
+    source: 'https://www.pafmuseum.com.pk/museum-map/',
+  },
+  'magnifiscience-centre': {
+    manager: {en: 'The Dawood Foundation', ur: 'دی داؤد فاؤنڈیشن'},
+    hours: {en: 'Monday to Thursday, 9 am–5 pm. Closed Friday. Saturday and Sunday, 10 am–7:30 pm.', ur: 'پیر سے جمعرات صبح ۹ سے شام ۵ بجے تک۔ جمعہ بند۔ ہفتہ اور اتوار صبح ۱۰ سے شام ۷:۳۰ بجے تک۔'},
+    fees: {en: 'Limited pass from PKR 800 and full building pass from PKR 1,300 on weekdays. Weekend prices differ.', ur: 'عام دنوں میں محدود پاس ۸۰۰ روپے اور پوری عمارت کا پاس ۱،۳۰۰ روپے سے شروع ہوتا ہے۔ ہفتہ اور اتوار کے نرخ الگ ہیں۔'},
+    source: 'https://www.magnifiscience.org/visit-info/',
+  },
+  'tdf-ghar': {manager: {en: 'The Dawood Foundation', ur: 'دی داؤد فاؤنڈیشن'}, source: 'https://www.dawoodfoundation.org/'},
+  'sbp-museum': {manager: {en: 'State Bank of Pakistan', ur: 'اسٹیٹ بینک آف پاکستان'}, source: 'https://www.sbp.org.pk/Museum/'},
+  'maritime-museum': {manager: {en: 'Pakistan Navy', ur: 'پاکستان بحریہ'}, source: 'https://www.pakistanmaritimemuseum.com/'},
+  'hindu-gymkhana': {manager: {en: 'National Academy of Performing Arts operates the venue.', ur: 'اس مقام کو نیشنل اکیڈمی آف پرفارمنگ آرٹس استعمال کرتی ہے۔'}, source: 'https://napa.org.pk/'},
+  'karachi-port-trust-building': {manager: {en: 'Karachi Port Trust', ur: 'کراچی پورٹ ٹرسٹ'}, source: 'https://kpt.gov.pk/'},
+  'kmc-building': {manager: {en: 'Karachi Metropolitan Corporation', ur: 'بلدیہ عظمیٰ کراچی'}, source: 'https://www.kmc.gos.pk/'},
+  'karachi-cantt-station': {manager: {en: 'Pakistan Railways', ur: 'پاکستان ریلوے'}, source: 'https://www.pakrail.gov.pk/'},
+  'karachi-city-station': {manager: {en: 'Pakistan Railways', ur: 'پاکستان ریلوے'}, source: 'https://www.pakrail.gov.pk/'},
+  'sindh-high-court': {manager: {en: 'High Court of Sindh', ur: 'سندھ ہائی کورٹ'}, source: 'https://www.sindhhighcourt.gov.pk/'},
+  'quaid-e-azam-house': {
+    manager: {en: 'Sindh Directorate General of Antiquities', ur: 'ڈائریکٹوریٹ جنرل آثارِ قدیمہ سندھ'},
+    hours: {en: '9 am–5 pm. Closed on Wednesdays.', ur: 'صبح ۹ سے شام ۵ بجے تک۔ بدھ کو بند۔'},
+    fees: {en: 'The directorate lists PKR 20 for adults, PKR 10 for children ages 6–12 and PKR 300 for international visitors.', ur: 'محکمے کے مطابق بڑوں کے لیے ۲۰ روپے، ۶ سے ۱۲ سال کے بچوں کے لیے ۱۰ روپے اور غیرملکی زائرین کے لیے ۳۰۰ روپے ہیں۔'},
+    source: 'https://antiquities.sindhculture.gov.pk/tour/quaid-e-azam-house-museum-karachi/',
+  },
+  'frere-hall': {source: 'https://stdc.gos.pk/'},
+  'wazir-mansion': {
+    manager: {en: 'Sindh Department of Culture, Tourism, Antiquities and Archives', ur: 'محکمہ ثقافت، سیاحت، آثارِ قدیمہ و آرکائیوز، حکومت سندھ'},
+    source: 'https://antiquities.sindhculture.gov.pk/tour/wazir-mansion-karachi/',
+  },
+  'chaukhandi-tombs': {source: 'https://doam.gov.pk/public/sites/5815'},
+};
+
+const karachiHotelGuide = 'https://www.google.com/travel/hotels/entity/CgsIp_zCl-Oiz-ekARAB';
+const luxuryInnGuide = 'https://www.google.com/travel/hotels/entity/ChkItoi_18vJmtp2Gg0vZy8xMWJ6eW5keXdjEAE';
+const hamsunGuide = 'https://www.google.com/travel/hotels/entity/ChoIiciw5IyQwtb_ARoNL2cvMTFzYnNfanpqehAB';
+
+// The hotel guides surface Google location review data. Counts reflect these snapshots.
+export const ratings: Record<string, { score: number; count: number; source: string }> = {
+  'frere-hall': { score: 4.4, count: 10699, source: karachiHotelGuide },
+  'mohatta-palace': { score: 4.5, count: 5798, source: karachiHotelGuide },
+  'empress-market': { score: 4.2, count: 8032, source: karachiHotelGuide },
+  'maritime-museum': { score: 4.5, count: 18832, source: karachiHotelGuide },
+  'clifton-beach': { score: 4.2, count: 3371, source: karachiHotelGuide },
+  'hill-park': { score: 4.1, count: 4929, source: karachiHotelGuide },
+  'quaid-e-azam-house': { score: 4.6, count: 2111, source: karachiHotelGuide },
+  'national-museum': { score: 4.3, count: 1940, source: karachiHotelGuide },
+  'masjid-e-tooba': { score: 4.8, count: 7179, source: luxuryInnGuide },
+  'karachi-safari-park': { score: 3.9, count: 10962, source: luxuryInnGuide },
+  'magnifiscience-centre': { score: 4.7, count: 4531, source: hamsunGuide },
+};

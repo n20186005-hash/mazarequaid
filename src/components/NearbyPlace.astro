@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { information, mapUrl, nearbyPath, places, ratings, type Locale, type Place } from '../data/nearby';
+const { locale, place } = Astro.props as { locale: Locale; place: Place };
+const en = locale === 'en';
+const entry = place[locale];
+const map = mapUrl(place);
+const info = information[place.slug];
+const rating = ratings[place.slug];
+const ratingLabel = en ? 'Google Travel · Source checked 8 Dec 2026' : 'گوگل ٹریول · ماخذ دیکھا گیا ۸ دسمبر ۲۰۲۶';
+const reviewCount = rating && new Intl.NumberFormat(en ? 'en' : 'ur-u-nu-arabext').format(rating.count);
+const image = place.photo ? `/images/karachi/${place.slug}.webp` : undefined;
+const title = en ? `${entry.name} visitor guide | Karachi` : `${entry.name} کی سیر | کراچی`;
+const path = nearbyPath('ur', place.slug);
+const canonical = new URL(nearbyPath(locale, place.slug), Astro.site).href;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: entry.name,
+  description: entry.intro,
+  url: canonical,
+  inLanguage: locale,
+  ...(image && { image: new URL(image, Astro.site).href }),
+  address: { '@type': 'PostalAddress', streetAddress: place.en.address, addressLocality: 'Karachi', addressCountry: 'PK' },
+  hasMap: map,
+};
+const duration = new Intl.NumberFormat(en ? 'en' : 'ur-u-nu-arabext').format(place.minutes);
+const time = en ? `Allow about ${duration} minutes at this stop.` : `اس پڑاؤ کے لیے تقریباً ${duration} منٹ رکھیں۔`;
+const labels = en
+  ? {directory:'Places to visit in Karachi', about:'About', manager:'Management', planning:'Plan your visit', facts:'At a glance', address:'Location', duration:'Suggested visit', hours:'Opening hours', fees:'Admission', travel:'Getting there', walk:'Suggested visit order', photo:'Photographs', stay:'Where to stay', reviews:'Visitor reviews', map:'Address and map', faq:'Questions and answers', sources:'Sources', more:'More places to visit', maps:'Open in Google Maps', credits:'Photograph source'}
+  : {directory:'کراچی کے دیدنی مقامات', about:'تعارف', manager:'انتظام', planning:'سیر کی تیاری', facts:'بنیادی معلومات', address:'مقام', duration:'تجویز کردہ وقت', hours:'کھلنے کے اوقات', fees:'داخلہ فیس', travel:'پہنچنے کا راستہ', walk:'سیر کی تجویز کردہ ترتیب', photo:'فوٹوگرافی', stay:'قیام کا علاقہ', reviews:'زائرین کی آرا', map:'پتہ اور نقشہ', faq:'سوالات اور جوابات', sources:'ماخذ', more:'مزید دیدنی مقامات', maps:'گوگل میپس میں دیکھیں', credits:'تصویر کا ماخذ'};
+const hours = info?.hours?.[locale] ?? (en ? 'For entry to a building or gated grounds, follow the venue’s current visitor notice.' : 'عمارت یا احاطے میں داخلے کے لیے مقام پر زائرین کا تازہ اعلان دیکھیں۔');
+const fees = info?.fees?.[locale] ?? (en ? 'Check the entrance notice for any admission or separate activity fee.' : 'داخلے یا الگ سرگرمی کی فیس کے لیے دروازے پر لگا اعلان دیکھیں۔');
+const photoTip = en ? 'Take the main view from a public path. Ask before photographing inside a building or a place of worship.' : 'مرکزی منظر عوامی راستے سے لیں۔ عمارت یا عبادت گاہ کے اندر تصویر لینے سے پہلے اجازت لیں۔';
+const stay = en ? 'Choose Saddar or Civil Lines for several central heritage stops. For a coastal itinerary, Clifton cuts down on cross-city trips.' : 'مرکزی تاریخی مقامات کی سیر کے لیے صدر یا سول لائنز میں قیام کریں۔ ساحلی پروگرام ہو تو کلفٹن سے شہر کے آر پار سفر کم ہوگا۔';
+const faq = [
+  [en ? `Where is ${entry.name}?` : `${entry.name} کہاں ہے؟`, entry.address],
+  [en ? 'How long should I allow?' : 'کتنا وقت رکھوں؟', time],
+  [en ? 'What should I look for first?' : 'سب سے پہلے کیا دیکھوں؟', entry.intro],
+  [en ? 'What is the best way to approach?' : 'پہنچنے کا مناسب راستہ کیا ہے؟', entry.travel],
+  [en ? 'What should I check before taking photos?' : 'تصویر سے پہلے کیا دیکھوں؟', photoTip],
+];
+const index = places.findIndex(item => item.slug === place.slug);
+const nearby = [places[(index + 1) % places.length], places[(index + places.length - 1) % places.length]];
+---
+<BaseLayout {locale} {title} {canonical} pagePath={path} description={entry.intro} {image} imageAlt={image ? entry.name : undefined}>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  <section class="bg-[#17473e] py-12 text-white">
+    <div class:list={['container-shell grid items-start gap-10', image && 'lg:grid-cols-2']}>
+      <div class="min-w-0">
+        <a class="text-[#e9c77a] underline" href={nearbyPath(locale)}>{labels.directory}</a>
+        <h1 class="guide-title mt-5 text-4xl font-bold lg:text-5xl">{entry.name}</h1>
+        <p class="mt-5 text-lg leading-9">{entry.intro}</p>
+        <p class="mt-5 leading-8">{entry.address}{info?.hours && <span class="block">{info.hours[locale]}</span>}</p>
+        {rating && <p class="mt-4 leading-8">
+          <bdi dir="ltr" class="font-bold">{rating.score.toFixed(1)} / 5</bdi> · {reviewCount} {en ? 'reviews' : 'آرا'}<br />
+          <a class="underline" href={rating.source}>{ratingLabel}</a>
+        </p>}
+        <a class="mt-6 inline-block rounded-full bg-[#e9c77a] px-5 py-3 font-bold text-[#162b27]" href={map}>{labels.maps} ↗</a>
+      </div>
+      {image && place.photo && <figure class="min-w-0">
+        <img src={image} width={place.photo.width} height={place.photo.height} alt={entry.name} class="h-auto w-full rounded-xl" fetchpriority="high" />
+        <figcaption class="mt-3 leading-8">{entry.name} · <a class="underline" href={place.photo.source}>{labels.credits}</a></figcaption>
+      </figure>}
+    </div>
+  </section>
+  <section class="bg-[#e9dfc9] py-12">
+    <div class="container-shell max-w-4xl">
+      <h2 class="text-3xl font-bold">{labels.about}</h2>
+      {info?.manager && <p class="mt-5 leading-9"><strong>{labels.manager} · </strong>{info.manager[locale]}</p>}
+      <h3 class="mt-6 text-xl font-bold">{labels.planning}</h3>
+      <p class="mt-3 leading-9">{time}</p>
+      <h3 class="mt-6 text-xl font-bold">{labels.facts}</h3>
+      <dl class="mt-3 grid gap-3 rounded-xl bg-white p-5 leading-8 sm:grid-cols-[auto_1fr]">
+        <dt class="font-bold">{labels.address}</dt><dd>{entry.address}</dd>
+        <dt class="font-bold">{labels.duration}</dt><dd>{time}</dd>
+        <dt class="font-bold">{labels.hours}</dt><dd>{hours}</dd>
+        <dt class="font-bold">{labels.fees}</dt><dd>{fees}</dd>
+      </dl>
+      <h3 class="mt-6 text-xl font-bold">{labels.travel}</h3>
+      <p class="mt-3 leading-9">{entry.travel}</p>
+    </div>
+  </section>
+  <section class="container-shell max-w-4xl py-12">
+    <h2 class="text-3xl font-bold">{labels.walk}</h2>
+    <ol class="mt-4 list-decimal space-y-3 ps-6 leading-8"><li>{entry.travel}</li><li>{entry.intro}</li><li>{photoTip}</li></ol>
+    <h3 class="mt-7 text-xl font-bold">{labels.photo}</h3><p class="mt-3 leading-9">{photoTip}</p>
+    <h3 class="mt-7 text-xl font-bold">{labels.stay}</h3><p class="mt-3 leading-9">{stay}</p>
+    <h3 class="mt-7 text-xl font-bold">{labels.reviews}</h3>
+    <p class="mt-3 leading-9"><a class="underline" href={map}>{en ? 'Read reviews on the place’s Google Maps listing' : 'اس مقام کی گوگل میپس فہرست پر زائرین کی آرا پڑھیں'} ↗</a></p>
+    <h3 class="mt-7 text-xl font-bold">{labels.map}</h3><p class="mt-3 leading-9">{entry.address} · <a class="underline" href={map}>{labels.maps}</a></p>
+  </section>
+  <section class="bg-[#e7f0ea] py-12">
+    <div class="container-shell max-w-4xl">
+      <h2 class="text-3xl font-bold">{labels.faq}</h2>
+      <div class="mt-4 divide-y divide-[#162b27]/20">
+        {faq.map(([q, a]) => <details class="py-4"><summary class="cursor-pointer text-lg font-bold">{q}</summary><p class="mt-3 leading-9">{a}</p></details>)}
+      </div>
+      <h2 class="mt-9 text-2xl font-bold">{labels.sources}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-6">
+        {info?.source && <li><a class="underline" href={info.source}>{en ? 'Venue or tourism authority' : 'مقام یا محکمۂ سیاحت'}</a></li>}
+        <li><a class="underline" href={place.source}>{en ? 'Background and location reference' : 'تعارف اور مقام کا حوالہ'}</a></li>
+      </ul>
+      <h2 class="mt-9 text-2xl font-bold">{labels.more}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-6">
+        {nearby.map(item => <li><a class="underline" href={nearbyPath(locale, item.slug)}>{item[locale].name}</a></li>)}
+        <li><a class="underline" href={nearbyPath(locale)}>{labels.directory}</a></li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

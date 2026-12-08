@@ -7,6 +7,8 @@ interface Props {
   image?: string;
   noindex?: boolean;
   canonical?: string;
+  pagePath?: string;
+  imageAlt?: string;
   locale?: 'ur' | 'en';
 }
 
@@ -16,12 +18,14 @@ const {
   image = '/images/social-guide.svg',
   noindex = false,
   canonical,
+  pagePath = '/',
+  imageAlt,
   locale = 'ur',
 } = Astro.props;
 
 const site = Astro.site ?? new URL('https://mazarequaid.com');
-const urUrl = site ? new URL('/', site).toString() : '/';
-const enUrl = site ? new URL('/en/', site).toString() : '/en/';
+const urUrl = site ? new URL(pagePath, site).toString() : '/';
+const enUrl = site ? new URL('/en' + pagePath, site).toString() : '/en/';
 const canonicalUrl = canonical ?? (locale === 'en' ? enUrl : urUrl);
 const imageUrl = site ? new URL(image, site).toString() : image;
 
@@ -52,6 +56,10 @@ const navEn: [string, string][] = [
   ['Sources', '#sources'],
 ];
 
+const isHome = pagePath === '/';
+const homePath = locale === 'en' ? '/en/' : '/';
+const languagePath = locale === 'en' ? urUrl : enUrl;
+const localLink = (href: string) => isHome || !href.startsWith('#') ? href : homePath + href;
 const navItems = locale === 'en' ? navEn : navUr;
 
 const footer = {
@@ -94,8 +102,8 @@ const siteName = locale === 'en' ? 'Mazar-e-Quaid Guide' : 'مزارِ قائد 
     <meta name="rating" content="general" />
     <meta name="geo.region" content="PK-SD" />
     <meta name="geo.placename" content="Karachi, Sindh, Pakistan" />
-    <meta name="geo.position" content="24.8753868;67.0409721" />
-    <meta name="ICBM" content="24.8753868, 67.0409721" />
+    {isHome && <meta name="geo.position" content="24.8753868;67.0409721" />}
+    {isHome && <meta name="ICBM" content="24.8753868, 67.0409721" />}
     <meta name="language" content="Urdu, English" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
@@ -122,15 +130,15 @@ const siteName = locale === 'en' ? 'Mazar-e-Quaid Guide' : 'مزارِ قائد 
     <meta property="og:site_name" content={siteName} />
     <meta property="og:image" content={imageUrl} />
     <meta property="og:image:secure_url" content={imageUrl} />
-    <meta property="og:image:type" content="image/svg+xml" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Typographic Mazar-e-Quaid guide card; not a photograph" />
+    {!imageAlt && <meta property="og:image:type" content="image/svg+xml" />}
+    {!imageAlt && <meta property="og:image:width" content="1200" />}
+    {!imageAlt && <meta property="og:image:height" content="630" />}
+    <meta property="og:image:alt" content={imageAlt ?? 'Typographic Mazar-e-Quaid guide card; not a photograph'} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={ogTitle} />
     <meta name="twitter:description" content={finalDesc} />
     <meta name="twitter:image" content={imageUrl} />
-    <meta name="twitter:image:alt" content="Mazar-e-Quaid guide card; not a photograph" />
+    <meta name="twitter:image:alt" content={imageAlt ?? 'Mazar-e-Quaid guide card; not a photograph'} />
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline define:vars={{ canonicalUrl }}>
       const analyticsWindow = Function('return this')();
@@ -143,15 +151,15 @@ const siteName = locale === 'en' ? 'Mazar-e-Quaid Guide' : 'مزارِ قائد 
   <body>
     <header class="relative z-20 bg-[#0d201d] text-white">
       <div class="container-shell flex items-center justify-between flex-wrap gap-4 py-5">
-        <a href="#top" class="group flex items-center gap-3" aria-label={locale === 'en' ? 'Mazar-e-Quaid, home' : 'مزارِ قائد، آغاز صفحہ'}>
+        <a href={localLink("#top")} class="group flex items-center gap-3" aria-label={locale === 'en' ? 'Mazar-e-Quaid, home' : 'مزارِ قائد، آغاز صفحہ'}>
           <img src="/logo.svg" width="180" height="46" alt={locale === 'en' ? 'Mazar-e-Quaid' : 'مزارِ قائد'} class="h-auto w-[150px] transition duration-300 group-hover:opacity-80 sm:w-[180px]" />
         </a>
         <nav aria-label={locale === 'en' ? 'Main navigation' : 'مرکزی نیویگیشن'} class="hidden items-center gap-4 text-[13px] font-bold lg:flex">
-          {navItems.map(([label, href]) => <a class="opacity-85 transition hover:text-[#e9c77a] hover:opacity-100" href={href}>{label}</a>)}
+          {navItems.map(([label, href]) => <a class="opacity-85 transition hover:text-[#e9c77a] hover:opacity-100" href={localLink(href)}>{label}</a>)}
         </nav>
-        <details class="mobile-menu lg:hidden"><summary>{locale==='en'?'Menu':'فہرست'}</summary><nav aria-label={locale==='en'?'Mobile navigation':'موبائل فہرست'}>{navItems.map(([label,href])=><a href={href}>{label}</a>)}<a href={locale==='en'?'/':'/en/'} lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a></nav></details>
-        <a href={locale==='en'?'/':'/en/'} class="hidden text-sm underline lg:inline-block" lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a>
-        <a href="#visit" class="rounded-full border border-white/45 px-4 py-2 text-xs font-bold transition hover:border-[#e9c77a] hover:bg-[#e9c77a] hover:text-[#162b27]">{locale === 'en' ? 'Plan your visit' : 'اپنے سفر کی تیاری'}</a>
+        <details class="mobile-menu lg:hidden"><summary>{locale==='en'?'Menu':'فہرست'}</summary><nav aria-label={locale==='en'?'Mobile navigation':'موبائل فہرست'}>{navItems.map(([label,href])=><a href={localLink(href)}>{label}</a>)}<a href={languagePath} lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a></nav></details>
+        <a href={languagePath} class="hidden text-sm underline lg:inline-block" lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a>
+        <a href={localLink("#visit")} class="rounded-full border border-white/45 px-4 py-2 text-xs font-bold transition hover:border-[#e9c77a] hover:bg-[#e9c77a] hover:text-[#162b27]">{locale === 'en' ? 'Plan your visit' : 'اپنے سفر کی تیاری'}</a>
       </div>
     </header>
     <main id="top">
@@ -167,7 +175,7 @@ const siteName = locale === 'en' ? 'Mazar-e-Quaid Guide' : 'مزارِ قائد 
         <div class="text-sm text-[#c5d5cc] md:text-left">
           <p class="mb-3 font-bold text-[#e9c77a]">{footer.quick}</p>
           <div class="flex flex-col gap-2">
-            {footer.links.map(([label, href]) => <a class="transition hover:text-white" href={href}>{label}</a>)}
+            {footer.links.map(([label, href]) => <a class="transition hover:text-white" href={localLink(href)}>{label}</a>)}
           </div>
         </div>
       </div>

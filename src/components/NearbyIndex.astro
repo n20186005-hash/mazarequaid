@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { nearbyPath, places, type Locale } from '../data/nearby';
+const { locale } = Astro.props as { locale: Locale };
+const en = locale === 'en';
+const title = en ? 'Places to visit near Mazar-e-Quaid and across Karachi' : 'مزارِ قائد کے قریب اور کراچی کے دیدنی مقامات';
+const description = en
+  ? 'Plan a Karachi outing from Mazar-e-Quaid with museum, architecture and coastal guides, photos and directions.'
+  : 'عجائب گھروں، تاریخی عمارتوں اور ساحلی مقامات کی تصاویر اور راستوں کے ساتھ مزارِ قائد سے کراچی کی سیر ترتیب دیں۔';
+---
+<BaseLayout {locale} pagePath="/nearby/" {title} {description}>
+  <section class="bg-[#17473e] py-12 text-white">
+    <div class="container-shell">
+      <a href={en ? '/en/' : '/'} class="underline">{en ? 'Mazar-e-Quaid guide' : 'مزارِ قائد گائیڈ'}</a>
+      <h1 class="guide-title mt-5 text-4xl font-bold lg:text-5xl">{title}</h1>
+      <p class="mt-5 max-w-3xl leading-9">{description}</p>
+    </div>
+  </section>
+  <section class="container-shell grid gap-5 py-12 sm:grid-cols-2 lg:grid-cols-3" aria-label={title}>
+    {places.map(place => <article class="rounded-xl border border-[#162b27]/15 bg-white p-6">
+      <h2 class="text-2xl font-bold"><a class="underline" href={nearbyPath(locale, place.slug)}>{place[locale].name}</a></h2>
+      <p class="mt-2 leading-8">{place[locale].address}</p>
+    </article>)}
+  </section>
+</BaseLayout>
