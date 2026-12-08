@@ -1,20 +1,70 @@
 import records from './karachi-places.json';
+import visitRecords from './karachi-visit.json';
 
 export type Locale = 'ur' | 'en';
 export type Place = (typeof records)[number];
 
+interface VisitCopy {
+  history: string;
+  features: string;
+  walk: string;
+  photo: string;
+  faq: string[];
+}
+
+export const visitDetails: Record<string, Record<Locale, VisitCopy> & {
+  management?: Record<Locale, string> & {source: string};
+}> = visitRecords;
+
 export const places = records;
 export const nearbyPath = (locale: Locale, slug = '') =>
   `${locale === 'en' ? '/en' : ''}/nearby/${slug ? slug + '/' : ''}`;
-export const mapUrl = (place: Place) =>
-  'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${place.en.name}, ${place.en.address}, Karachi, Pakistan`);
+const mapDestinations: Record<string, string> = {
+  'mohatta-palace': 'Mohatta Palace Museum, 7 Hatim Alvi Road, Clifton',
+  'quaid-e-azam-house': 'Quaid-e-Azam House Museum (Flagstaff House), Fatima Jinnah Road, Karachi Cantonment',
+  'wazir-mansion': 'Quaid-i-Azam Birthplace Museum (Wazir Mansion), Newnham Road, Kharadar',
+  'clifton-beach': 'Clifton Beach (Sea View), Sea View Road, Clifton',
+  'masjid-e-tooba': 'Masjid-e-Tooba, Old Korangi Road, DHA Phase 2',
+  'st-andrews-church': 'St Andrew’s Church (Scottish Kirk), Saddar',
+  'panchmukhi-hanuman-temple': 'Shri Panchmukhi Hanuman Mandir, Soldier Bazaar',
+  'hindu-gymkhana': 'Hindu Gymkhana, National Academy of Performing Arts, M. R. Kiyani Road',
+  'varun-dev-temple': 'Shri Varun Dev Mandir, Manora waterfront, Karachi Harbour',
+  'french-beach': 'French Beach, between Hawke’s Bay and Paradise Point',
+};
+
+export const mapUrl = (place: Place) => {
+  const destination = mapDestinations[place.slug] ?? `${place.en.name}, ${place.en.address}`;
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${destination}, Karachi, Pakistan`);
+};
+
+const nearbyGroups = [
+  ['frere-hall', 'quaid-e-azam-house', 'hindu-gymkhana', 'sindh-high-court', 'national-museum'],
+  ['empress-market', 'st-patricks-cathedral', 'st-andrews-church', 'burns-road'],
+  ['wazir-mansion', 'karachi-port-trust-building', 'denso-hall', 'kmc-building', 'swaminarayan-mandir'],
+  ['sbp-museum', 'habib-bank-plaza', 'karachi-city-station', 'magnifiscience-centre'],
+  ['mohatta-palace', 'bagh-ibn-e-qasim', 'clifton-beach', 'masjid-e-tooba'],
+  ['paf-museum', 'maritime-museum', 'karachi-safari-park', 'hill-park', 'chaukhandi-tombs'],
+  ['karachi-zoo', 'panchmukhi-hanuman-temple', 'empress-market'],
+  ['varun-dev-temple', 'sandspit-beach', 'french-beach'],
+  ['karachi-cantt-station', 'quaid-e-azam-house', 'frere-hall'],
+];
+
+export const relatedPlaces = (slug: string) => {
+  const group = nearbyGroups.find(routes => routes[0] === slug)
+    ?? nearbyGroups.find(routes => routes.includes(slug));
+  return (group ?? []).filter(route => route !== slug).slice(0, 3)
+    .flatMap(route => places.filter(place => place.slug === route));
+};
+
+export const featuredPlaces = ['quaid-e-azam-house', 'frere-hall', 'empress-market']
+  .flatMap(slug => places.filter(place => place.slug === slug));
 
 export const information: Record<string, Partial<Record<'manager' | 'hours' | 'fees', Record<Locale, string>>> & {source?: string}> = {
   'mohatta-palace': {
     manager: {en: 'Mohatta Palace Museum', ur: 'موہٹہ پیلس عجائب گھر'},
     hours: {en: 'Tuesday to Sunday, 11 am–6 pm. Closed on Mondays. Check the museum’s notice for public holidays and Ramadan.', ur: 'منگل سے اتوار، صبح ۱۱ سے شام ۶ بجے تک۔ پیر کو بند۔ عام تعطیلات اور رمضان کے لیے عجائب گھر کا اعلان دیکھیں۔'},
-    fees: {en: 'The museum lists PKR 30 for adults and free admission for seniors, school pupils and children under 12.', ur: 'عجائب گھر کے مطابق بڑوں کا ٹکٹ ۳۰ روپے ہے۔ بزرگوں، اسکول کے طلبہ اور ۱۲ سال سے کم عمر بچوں کا داخلہ مفت ہے۔'},
-    source: 'https://mohattapalacemuseum.com/Visite%20the%20Museum.html',
+    fees: {en: 'The museum lists PKR 100 for adults and free admission for children under 12.', ur: 'عجائب گھر کے مطابق بڑوں کا ٹکٹ ۱۰۰ روپے ہے۔ ۱۲ سال سے کم عمر بچوں کا داخلہ مفت ہے۔'},
+    source: 'https://www.mohattapalacemuseum.org/about-the-museum',
   },
   'paf-museum': {
     manager: {en: 'Pakistan Air Force Museum', ur: 'پاکستان فضائیہ کا عجائب گھر'},
