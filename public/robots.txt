@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Standard sitemap pointer
-Sitemap: https://mazarequaid.com/sitemap-index.xml
+Sitemap: https://mazarequaid.com/sitemap.xml
 
 # PWA assets are public
 Allow: /manifest.webmanifest

@@ -14,7 +14,13 @@ export async function route(request, env, context, delegate = server) {
   const errorAlias = /^\/(?:(?:en)\/)?404(?:\/|\.html)?$/.test(url.pathname);
   const language = url.pathname.split('/')[1];
   const errorPath = ['en'].includes(language) ? `/${language}/404` : '/404';
-  const effective = errorAlias ? new Request(new URL(errorPath,url),{method:'GET'}) : request;
+  let effective = request;
+  if (errorAlias) {
+    effective = new Request(new URL(errorPath, url), {method: 'GET'});
+  } else if ((request.method === 'GET' || head) && url.pathname === '/sitemap.xml') {
+    url.pathname = '/sitemap-0.xml';
+    effective = new Request(url, request);
+  }
   let response = await delegate.fetch(effective, env, context);
   if (errorAlias || response.status === 404) {
     if (!errorAlias) response = await delegate.fetch(new Request(new URL(errorPath,url),{method:'GET'}),env,context);
