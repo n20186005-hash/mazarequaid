@@ -1,3 +1,4 @@
+import { SITE } from './site';
 import records from './karachi-places.json';
 import visitRecords from './karachi-visit.json';
 
@@ -66,6 +67,7 @@ const mapPlaceIds: Record<string, string> = {
 };
 
 const mapListingUrls: Record<string, string> = {
+  'mazar-e-quaid': SITE.mapsUrl,
   'habib-bank-plaza': 'https://www.google.com/maps?cid=14689099054919987298',
 };
 
@@ -93,6 +95,7 @@ export const mapUrl = (place: Place) => {
 };
 
 const nearbyGroups = [
+  ['mazar-e-quaid', 'quaid-e-azam-house', 'frere-hall', 'wazir-mansion'],
   ['frere-hall', 'quaid-e-azam-house', 'hindu-gymkhana', 'sindh-high-court', 'national-museum'],
   ['empress-market', 'st-patricks-cathedral', 'st-andrews-church', 'burns-road'],
   ['wazir-mansion', 'karachi-port-trust-building', 'denso-hall', 'kmc-building', 'swaminarayan-mandir'],
@@ -115,6 +118,7 @@ export const featuredPlaces = ['quaid-e-azam-house', 'frere-hall', 'empress-mark
   .flatMap(slug => places.filter(place => place.slug === slug));
 
 export const information: Record<string, Partial<Record<'manager' | 'hours' | 'fees', Record<Locale, string>>> & {source?: string; visitorSource?: string}> = {
+  'mazar-e-quaid': {source:'https://qmmb.gov.pk/mausoleum.html', visitorSource:SITE.authority},
   'mohatta-palace': {
     manager: {en: 'Mohatta Palace Museum', ur: 'موہٹہ پیلس عجائب گھر'},
     hours: {en: 'Tuesday to Sunday, 11 am–6 pm. Closed on Mondays. Check the museum’s notice for public holidays and Ramadan.', ur: 'منگل سے اتوار، صبح ۱۱ سے شام ۶ بجے تک۔ پیر کو بند۔ عام تعطیلات اور رمضان کے لیے عجائب گھر کا اعلان دیکھیں۔'},

@@ -29,7 +29,14 @@ export const GUIDE = {
  rating:'Google Maps snapshot', ratingDate:'29 October 2026 · third-party ratings, not reviews collected by this guide',
  faqTitle:'Questions before a visit',
  faq:[
- ['Is Mazar-e-Quaid open now?','We have not confirmed a current public schedule or reopening date from QMMB. The Senate discussed restrictions and reopening arrangements in July and August 2026. Contact QMMB before travelling; access to one part does not guarantee access to the rest.'],
+
+ ["How long should I allow for the garden walk?", "Allow about 20 minutes for the view from the main path and a second view from a corner. Add time for gate checks and the museum."],
+ ["Which destination should I give my driver?", "Use Mazar-e-Quaid on M. A. Jinnah Road. Flagstaff House on Fatima Jinnah Road is a separate museum."],
+ ["What is inside Aiwan-e-Nawadrat?", "The collection includes Jinnah’s clothing, furniture, writing materials and two cars. Ask whether the exhibition hall is admitting visitors that day."],
+ ["Can I visit without climbing steps?", "Ask the board which gate has a step-free route to the garden and whether it continues to the platform. Arrange pickup at the same gate."],
+ ["What should I look for from the garden?", "Stand in line with the arch, then move towards a corner to see two façades. Look at the shadow in the arch and the copper grille against the white marble."],
+ ["How can I plan a family visit?", "Pick a cooler part of the day, agree on a meeting point at the entrance and start with the short garden walk before deciding on the exhibition."],
+ ["Where can I continue the Jinnah trail?", "Visit Wazir Mansion in Kharadar for his birthplace or Quaid-e-Azam House for the setting of a family home. Check admission at each museum separately."], ['Is Mazar-e-Quaid open now?','We have not confirmed a current public schedule or reopening date from QMMB. The Senate discussed restrictions and reopening arrangements in July and August 2026. Contact QMMB before travelling; access to one part does not guarantee access to the rest.'],
  ['Is entry free, and what does a ticket cost?','Free admission is not confirmed, and no current mausoleum tariff has been verified. Ask QMMB about mausoleum entry, the museum and parking separately. This guide sells no tickets.'],
  ['Where is it and who manages it?','The mausoleum is in central Karachi on Muhammad Ali Jinnah Road. Quaid-i-Azam Mazar Management Board (QMMB) is the government management authority; this website is an independent guide.'],
  ['Who designed the mausoleum?','The federal archaeology inventory names Yahya Merchant, places the design in the 1960s and records completion in 1971. The memorial is the resting place of Muhammad Ali Jinnah.'],
@@ -70,7 +77,14 @@ export const GUIDE = {
  rating:'Google Maps کی معلومات', ratingDate:'۲۹ اکتوبر ۲۰۲۶ · تیسرے فریق کی درجہ بندی؛ اس رہنما کی جمع کردہ آرا نہیں',
  faqTitle:'روانگی سے پہلے سوالات',
  faq:[
- ['کیا مزارِ قائد اس وقت کھلا ہے؟','QMMB سے موجودہ عوامی شیڈول یا دوبارہ کھلنے کی تاریخ کی تصدیق نہیں ہوئی۔ جولائی اور اگست ۲۰۲۶ میں سینیٹ نے پابندیوں اور دوبارہ کھولنے کے انتظامات پر بات کی تھی۔ سفر سے پہلے QMMB سے پوچھیں؛ ایک حصے میں داخلہ باقی حصوں کی اجازت نہیں ہے۔'],
+
+ ["باغ کی سیر کے لیے کتنا وقت رکھوں؟", "مرکزی روش اور کونے سے عمارت دیکھنے کے لیے تقریباً بیس منٹ رکھیں۔ داخلے کی جانچ اور عجائب گھر کے لیے الگ وقت رکھیں۔"],
+ ["ڈرائیور کو کون سا مقام بتاؤں؟", "ایم اے جناح روڈ پر مزارِ قائد کا نام بتائیں۔ فاطمہ جناح روڈ پر فلیگ اسٹاف ہاؤس ایک الگ عجائب گھر ہے۔"],
+ ["ایوانِ نوادرات میں کیا ہے؟", "مجموعے میں قائد اعظم کا لباس، فرنیچر، لکھنے کا سامان اور دو گاڑیاں شامل ہیں۔ اسی دن نمائش گاہ میں داخلے کا پتا کر لیں۔"],
+ ["کیا سیڑھیاں چڑھے بغیر سیر ہو سکتی ہے؟", "بورڈ سے پوچھیں کہ کس دروازے سے باغ تک بغیر سیڑھیوں کا راستہ ہے اور کیا وہ چبوترے تک جاتا ہے۔ واپسی کے لیے اسی دروازے پر گاڑی بلائیں۔"],
+ ["باغ سے کن چیزوں پر غور کروں؟", "محراب کے سامنے کھڑے ہوں، پھر کونے کی طرف بڑھیں تاکہ دونوں رخ نظر آئیں۔ سفید سنگِ مرمر کے مقابلے میں محراب کا سایہ اور تانبے کی جالی دیکھیں۔"],
+ ["بچوں کے ساتھ سیر کیسے ترتیب دوں؟", "دن کا ٹھنڈا حصہ چنیں، دروازے پر ملنے کی جگہ طے کریں اور نمائش گاہ جانے کا فیصلہ کرنے سے پہلے باغ میں مختصر چہل قدمی کریں۔"],
+ ["قائد اعظم سے وابستہ اور کون سی جگہ دیکھوں؟", "جائے پیدائش دیکھنے کے لیے کھارادر میں وزیر مینشن جائیں یا گھر کا ماحول دیکھنے کے لیے قائد اعظم ہاؤس کا رخ کریں۔ دونوں عجائب گھروں میں داخلے کا الگ پتا کریں۔"], ['کیا مزارِ قائد اس وقت کھلا ہے؟','QMMB سے موجودہ عوامی شیڈول یا دوبارہ کھلنے کی تاریخ کی تصدیق نہیں ہوئی۔ جولائی اور اگست ۲۰۲۶ میں سینیٹ نے پابندیوں اور دوبارہ کھولنے کے انتظامات پر بات کی تھی۔ سفر سے پہلے QMMB سے پوچھیں؛ ایک حصے میں داخلہ باقی حصوں کی اجازت نہیں ہے۔'],
  ['کیا داخلہ مفت ہے اور ٹکٹ کتنا ہے؟','مفت داخلے یا مزار کی موجودہ قیمت کی تصدیق نہیں ہوئی۔ QMMB سے مزار، عجائب گھر اور پارکنگ کی فیس الگ پوچھیں۔ یہ رہنما ٹکٹ نہیں بیچتا۔'],
  ['یہ کہاں ہے اور انتظام کون کرتا ہے؟','مزار کراچی میں محمد علی جناح روڈ پر ہے۔ قائد اعظم مزار مینجمنٹ بورڈ، QMMB، سرکاری انتظامی ادارہ ہے؛ یہ ویب سائٹ ایک آزاد رہنما ہے۔'],
  ['مقبرے کا معمار کون تھا؟','وفاقی آثارِ قدیمہ کے اندراج میں یحییٰ مرچنٹ کا نام، ۱۹۶۰ کی دہائی میں ڈیزائن اور ۱۹۷۱ میں تکمیل درج ہے۔ یہ محمد علی جناح کی آخری آرام گاہ ہے۔'],

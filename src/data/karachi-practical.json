@@ -428,6 +428,19 @@
         "plan": "دن کی روشنی میں سامنے کا مختصر پڑاؤ رکھیں۔ باقی سیر سول لائنز کی عوامی سڑکوں پر رکھیں۔",
         "notes": "عدالت آنے والوں کے لیے راستہ کھلا رکھیں۔ حفاظتی ہدایات مانیں اور چوکیوں اور لوگوں کو تصویر میں شامل نہ کریں。"
       }
+    },
+    "mazar-e-quaid": {
+      "kind": "memorial",
+      "en": {
+        "tagline": "A garden walk from the marble arches to Jinnah’s personal collection",
+        "plan": "With 20 minutes, stay on the garden axis and compare the frontal and corner views. With an hour, add the exhibition hall if it is open. Allow extra time for entry.",
+        "notes": "Keep voices low near the tomb. If anyone in your group needs a step-free approach, ask which gate connects to an accessible path before choosing a drop-off."
+      },
+      "ur": {
+        "tagline": "باغ کی سیر، سنگِ مرمر کی محرابیں اور قائد اعظم کی ذاتی اشیا",
+        "plan": "بیس منٹ ہوں تو باغ کی مرکزی روش سے عمارت کو سامنے اور کونے سے دیکھیں۔ ایک گھنٹہ ہو تو نمائش گاہ کھلی ہونے پر وہاں بھی جائیں۔ داخلے کے لیے اضافی وقت رکھیں۔",
+        "notes": "مزار کے قریب آہستہ بات کریں۔ اگر کسی ساتھی کو بغیر سیڑھیوں کا راستہ چاہیے تو اترنے کی جگہ طے کرنے سے پہلے مناسب دروازے کا پتا کریں۔"
+      }
     }
   },
   "profiles": {
@@ -537,6 +550,18 @@
         "type": "محفوظ تاریخی قبرستان",
         "access": "دن کی روشنی کا وقت چنیں اور کراچی واپسی کی گاڑی کے لیے وقت رکھیں۔",
         "fee": "ڈرائیور سے آنے جانے کا کرایہ طے کریں اور دروازے پر زائرین کے انتظام کے مطابق داخل ہوں۔"
+      }
+    },
+    "memorial": {
+      "en": {
+        "type": "National memorial, gardens and museum",
+        "access": "Choose a cooler daylight hour. Ask QMMB which gates, gardens and halls will admit visitors on your date.",
+        "fee": "Ask the board for separate prices for the mausoleum, exhibition hall and parking before you set out."
+      },
+      "ur": {
+        "type": "قومی یادگار، باغ اور عجائب گھر",
+        "access": "دن کا نسبتاً ٹھنڈا وقت چنیں۔ بورڈ سے پوچھیں کہ آپ کی آمد کے دن کون سے دروازے، باغ اور ہال زائرین کے لیے کھلے ہوں گے۔",
+        "fee": "روانگی سے پہلے بورڈ سے مزار، نمائش گاہ اور پارکنگ کی الگ الگ فیس پوچھیں۔"
       }
     }
   },

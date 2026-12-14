@@ -2,6 +2,7 @@
 import '../styles/global.css';
 
 interface Props {
+  placeName?: string;
   title?: string;
   description?: string;
   image?: string;
@@ -13,6 +14,7 @@ interface Props {
 }
 
 const {
+  placeName,
   title,
   description,
   image = '/images/social-guide.svg',
@@ -60,7 +62,10 @@ const isHome = pagePath === '/';
 const homePath = locale === 'en' ? '/en/' : '/';
 const languagePath = locale === 'en' ? urUrl : enUrl;
 const localLink = (href: string) => isHome || !href.startsWith('#') ? href : homePath + href;
-const navItems = locale === 'en' ? navEn : navUr;
+const navItems = placeName ? (locale === 'en'
+  ? [['Home',homePath],['About','#about'],['Route','#route'],['Map','#map'],['FAQ','#faq']]
+  : [['صفحۂ اول',homePath],['تعارف','#about'],['راستہ','#route'],['نقشہ','#map'],['سوالات','#faq']])
+  : locale === 'en' ? navEn : navUr;
 
 const footer = {
   ur: {
@@ -151,15 +156,15 @@ const siteName = locale === 'en' ? 'Mazar-e-Quaid Guide' : 'مزارِ قائد 
   <body>
     <header class="relative z-20 bg-[#0d201d] text-white">
       <div class="container-shell flex items-center justify-between flex-wrap gap-4 py-5">
-        <a href={localLink("#top")} class="group flex items-center gap-3" aria-label={locale === 'en' ? 'Mazar-e-Quaid, home' : 'مزارِ قائد، آغاز صفحہ'}>
+        {placeName ? <a href="#top" class="min-w-0 flex-1 text-xl font-bold leading-relaxed [overflow-wrap:anywhere]">{placeName}</a> : <a href={localLink("#top")} class="group flex items-center gap-3" aria-label={locale === 'en' ? 'Mazar-e-Quaid, home' : 'مزارِ قائد، آغاز صفحہ'}>
           <img src="/logo.svg" width="180" height="46" alt={locale === 'en' ? 'Mazar-e-Quaid' : 'مزارِ قائد'} class="h-auto w-[150px] transition duration-300 group-hover:opacity-80 sm:w-[180px]" />
-        </a>
+        </a>}
         <nav aria-label={locale === 'en' ? 'Main navigation' : 'مرکزی نیویگیشن'} class="hidden items-center gap-4 text-[13px] font-bold lg:flex">
-          {navItems.map(([label, href]) => <a class="opacity-85 transition hover:text-[#e9c77a] hover:opacity-100" href={localLink(href)}>{label}</a>)}
+          {navItems.map(([label, href]) => <a class="opacity-85 transition hover:text-[#e9c77a] hover:opacity-100" href={placeName ? href : localLink(href)}>{label}</a>)}
         </nav>
-        <details class="mobile-menu lg:hidden"><summary>{locale==='en'?'Menu':'فہرست'}</summary><nav aria-label={locale==='en'?'Mobile navigation':'موبائل فہرست'}>{navItems.map(([label,href])=><a href={localLink(href)}>{label}</a>)}<a href={languagePath} lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a></nav></details>
+        <details class="mobile-menu lg:hidden"><summary>{locale==='en'?'Menu':'فہرست'}</summary><nav aria-label={locale==='en'?'Mobile navigation':'موبائل فہرست'}>{navItems.map(([label,href])=><a href={placeName ? href : localLink(href)}>{label}</a>)}<a href={languagePath} lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a></nav></details>
         <a href={languagePath} class="hidden text-sm underline lg:inline-block" lang={locale==='en'?'ur':'en'}>{locale==='en'?'اردو':'English'}</a>
-        <a href={localLink("#visit")} class="rounded-full border border-white/45 px-4 py-2 text-xs font-bold transition hover:border-[#e9c77a] hover:bg-[#e9c77a] hover:text-[#162b27]">{locale === 'en' ? 'Plan your visit' : 'اپنے سفر کی تیاری'}</a>
+        <a href={placeName ? "#visitor-facts" : localLink("#visit")} class="rounded-full border border-white/45 px-4 py-2 text-xs font-bold transition hover:border-[#e9c77a] hover:bg-[#e9c77a] hover:text-[#162b27]">{locale === 'en' ? 'Plan your visit' : 'اپنے سفر کی تیاری'}</a>
       </div>
     </header>
     <main id="top">

@@ -1,5 +1,27 @@
 [
   {
+    "slug": "mazar-e-quaid",
+    "minutes": 60,
+    "source": "https://doam.gov.pk/public/sites/6039",
+    "photo": {
+      "width": 1600,
+      "height": 940,
+      "source": "https://commons.wikimedia.org/wiki/File:Jinnah_Mausoleum.JPG"
+    },
+    "en": {
+      "name": "Muhammad Ali Jinnah Mausoleum (Mazaar e Quaid)",
+      "address": "Muhammad Ali Jinnah Road, Central Jacob Lines, Karachi",
+      "intro": "From the garden, the dome seems to sit directly on a square of white marble. Walk towards a corner and the flat silhouette separates into a high platform, two deep arches and the curve of the dome. Leave time for the collection of Jinnah’s personal belongings.",
+      "travel": "Show your driver the Mazar-e-Quaid pin on M. A. Jinnah Road. Confirm the public gate with the board before booking and agree on a pickup point on the same side of the road."
+    },
+    "ur": {
+      "name": "مزارِ قائد، محمد علی جناح کا مقبرہ",
+      "address": "محمد علی جناح روڈ، سینٹرل جیکب لائنز، کراچی",
+      "intro": "باغ سے دیکھیں تو یوں لگتا ہے کہ گنبد سفید سنگِ مرمر کے ایک مربع پر رکھا ہے۔ کونے کی طرف بڑھیں تو اونچا چبوترہ، دو گہری محرابیں اور گنبد کا خم الگ الگ نمایاں ہوتے ہیں۔ قائد اعظم کے ذاتی استعمال کی اشیا دیکھنے کے لیے بھی وقت رکھیں۔",
+      "travel": "ڈرائیور کو نقشے پر ایم اے جناح روڈ پر واقع مزارِ قائد دکھائیں۔ گاڑی بک کرنے سے پہلے بورڈ سے عوامی دروازے کا پتا کریں اور واپسی کے لیے سڑک کی اسی جانب جگہ طے کر لیں۔"
+    }
+  },
+  {
     "slug": "frere-hall",
     "minutes": 45,
     "en": {

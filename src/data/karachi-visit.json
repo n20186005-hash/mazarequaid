@@ -829,5 +829,32 @@
         "کورٹ روڈ کے دروازے سے ہٹ کر فٹ پاتھ کی جگہ چنیں اور حفاظتی عملے کی ہدایات مانیں۔"
       ]
     }
+  },
+  "mazar-e-quaid": {
+    "management": {
+      "en": "Quaid-i-Azam Mazar Management Board (QMMB)",
+      "ur": "قائد اعظم مزار مینجمنٹ بورڈ",
+      "source": "https://qmmb.gov.pk/"
+    },
+    "en": {
+      "history": "Muhammad Ali Jinnah died on 11 September 1948. Public donations helped fund a memorial at his burial place in central Karachi. Yahya Merchant designed the building in the 1960s. The federal archaeology inventory records its completion in 1971.",
+      "features": "The arch appears dark against the sunlit marble. Look along its inner edge to see how far it recedes, then compare the fine pattern of the copper grilles with the broad unbroken wall above.",
+      "walk": "Start on a garden path facing the centre of an arch. Move diagonally until two façades are visible, then follow the marked approach to the platform if open. Ask for Aiwan-e-Nawadrat before returning to your gate.",
+      "photo": "Where photography is permitted, frame the whole dome from the garden edge. Keep people out of the frame and avoid pointing the camera into the mausoleum.",
+      "faq": [
+        "What can I see in Aiwan-e-Nawadrat?",
+        "Look for Jinnah’s clothes, writing materials and furniture. Compare these everyday objects with the formal addresses presented to him. The collection also includes two cars."
+      ]
+    },
+    "ur": {
+      "history": "محمد علی جناح کا انتقال ۱۱ ستمبر ۱۹۴۸ کو ہوا۔ کراچی کے وسط میں ان کی تدفین کی جگہ پر یادگار بنانے کے لیے عوام نے چندہ دیا۔ یحییٰ مرچنٹ نے ۱۹۶۰ کی دہائی میں عمارت کا نقشہ بنایا۔ وفاقی محکمۂ آثارِ قدیمہ کے مطابق تعمیر ۱۹۷۱ میں مکمل ہوئی۔",
+      "features": "دھوپ میں چمکتے سنگِ مرمر کے مقابلے میں محراب کا اندرونی حصہ گہرا دکھائی دیتا ہے۔ اس کے اندرونی کنارے کو دیکھ کر گہرائی کا اندازہ لگائیں، پھر تانبے کی جالی کی باریک نقش کاری کا موازنہ اوپر کی وسیع سادہ دیوار سے کریں۔",
+      "walk": "باغ کی اس روش سے شروع کریں جو محراب کے عین سامنے ہے۔ ترچھے چلیں یہاں تک کہ عمارت کے دو رخ نظر آئیں۔ اجازت ہو تو مقررہ راستے سے چبوترے تک جائیں۔ واپسی سے پہلے ایوانِ نوادرات کا راستہ پوچھیں۔",
+      "photo": "جہاں تصویر لینے کی اجازت ہو وہاں باغ کے کنارے سے پورا گنبد تصویر میں لیں۔ زائرین کو تصویر میں شامل نہ کریں اور کیمرہ مقبرے کے اندر کی طرف نہ کریں۔",
+      "faq": [
+        "ایوانِ نوادرات میں کیا دیکھیں؟",
+        "قائد اعظم کے لباس، لکھنے کے سامان اور فرنیچر کو دیکھیں۔ روزمرہ کی ان چیزوں کا موازنہ انہیں پیش کیے گئے رسمی سپاس ناموں سے کریں۔ مجموعے میں دو گاڑیاں بھی ہیں۔"
+      ]
+    }
   }
 }
