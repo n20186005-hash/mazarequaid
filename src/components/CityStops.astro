@@ -11,9 +11,9 @@ const number = new Intl.NumberFormat(en?'en':'ur-u-nu-arabext');
   const memorial=item.slug==='mazar-e-quaid';
   return <section class="mt-8 flow-root space-y-3 border-t border-[#162b27]/15 pt-6 leading-9">
     <h3 class="text-2xl font-bold"><a class="underline decoration-[#b68a4a] underline-offset-4" href={nearbyPath(locale,item.slug)}>{number.format(offset+i+1)}. {text.name}</a></h3>
-    {photos && !memorial && item.photo && <figure class="mb-3 sm:float-end sm:ms-6 sm:w-2/5">
-      <img loading="lazy" src={`/images/karachi/${item.slug}.webp`} width={item.photo.width} height={item.photo.height} class="h-auto w-full rounded-xl" alt={text.name}/>
-      <figcaption class="mt-1 text-sm leading-7">{text.name} · <a class="underline" href={item.photo.source}>{en?'Photo credit':'تصویر کا ماخذ'}</a></figcaption>
+    {photos && item.photo && <figure class="mb-3 sm:float-end sm:ms-6 sm:w-2/5">
+      <img loading={memorial ? "eager" : "lazy"} src={memorial ? "/images/mazar-upper.webp" : `/images/karachi/${item.slug}.webp`} width={item.photo.width} height={item.photo.height} class="h-auto w-full rounded-xl" alt={text.name}/>
+      <figcaption class="mt-1 text-sm leading-7">{text.name} · <a class="underline" href={item.photo.source}>{en?'Photo credit':'تصویر کا ماخذ'}</a>{memorial && <span class="block"><bdi dir="ltr">M.irfan44 / Willard84 · <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></bdi> · {en ? 'Cropped and resized' : 'تصویر تراش کر سائز کم کیا گیا'}</span>}</figcaption>
     </figure>}
     <p class="font-bold text-[#17473e]">{number.format(item.minutes)} {en?'minutes':'منٹ'} · {text.address}</p>
     <p>{visitDetails[item.slug][locale].history}</p>
