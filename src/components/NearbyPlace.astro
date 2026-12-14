@@ -30,6 +30,10 @@ const admission = info?.fees?.[locale] ?? profile.fee;
 const management = visit.management?.[locale] ?? info?.manager?.[locale];
 const managementSource = visit.management?.source ?? info?.source;
 const mapLabel = en ? `Find ${entry.name} on Google Maps` : `${entry.name} کا راستہ گوگل میپس میں دیکھیں`;
+const seaView = place.slug === 'clifton-beach' ? {
+  name: en ? 'Sea-View Beach' : 'سی ویو بیچ',
+  map: 'https://maps.app.goo.gl/hjp2dK8jHKv9iSQp7',
+} : null;
 const mazar = place.slug === 'mazar-e-quaid';
 const rating = mazar ? {score:Number(SITE.ratingValue),count:Number(SITE.reviewCount.replace(',','')),source:SITE.mapsUrl} : ratings[place.slug];
 const ratingLabel = mazar ? (en ? 'Google Maps · 29 October 2026' : 'گوگل میپس · ۲۹ اکتوبر ۲۰۲۶') : en ? 'Google Travel · Source checked 8 Dec 2026' : 'گوگل ٹریول · ماخذ دیکھا گیا ۸ دسمبر ۲۰۲۶';
@@ -133,6 +137,7 @@ const next = mazar ? nearby[0] : options[0];
       <h2 class="mt-7 text-2xl font-bold">{labels.planning}</h2>
       <p class="mt-3 leading-9">{time} {mazar ? local.plan : local.notes}</p>
       <nav class="mt-6 flex flex-wrap gap-x-6 gap-y-3 font-bold leading-8 underline">
+        {seaView && <a href="#sea-view-beach">{seaView.name}</a>}
         <a href="#highlights">{labels.features}</a>
         <a href="#itinerary">{en?'Itinerary':'سیر کا پروگرام'}</a>
         <a href="#visitor-facts">{labels.facts}</a>
@@ -147,6 +152,13 @@ const next = mazar ? nearby[0] : options[0];
   <section class="container-shell max-w-4xl py-12">
     <article id="highlights" class="mb-12 leading-9">
       <h2 class="text-3xl font-bold">{mazar ? (en?'10 things to see in the mausoleum complex':'مزار کے احاطے میں دیکھنے کی ۱۰ خاص چیزیں') : (en?`How to explore ${entry.name}`:`${entry.name} کی سیر کیسے کریں؟`)}</h2>
+      {seaView && <section id="sea-view-beach" class="mt-7 space-y-3 rounded-xl border-s-4 border-[#b68a4a] bg-[#e7f0ea] p-5 sm:p-7">
+        <h3 class="text-2xl font-bold">{seaView.name}</h3>
+        <p class="font-bold text-[#17473e]">{en ? 'A 20-minute promenade walk at Clifton Beach' : 'کلفٹن کے ساحل پر بیس منٹ کی چہل قدمی'}</p>
+        <p>{en ? 'Use the Sea-View Beach pin to meet your group along Sea View Road. Pick a sign on the road side that everyone can recognise, then follow the paved promenade for about ten minutes with the Arabian Sea beside you.' : 'سی ویو روڈ پر ساتھیوں سے ملنے کے لیے نقشے پر سی ویو بیچ کا مقام استعمال کریں۔ سڑک کی طرف کوئی ایسا بورڈ چنیں جسے سب پہچان سکیں۔ پھر بحیرۂ عرب کے ساتھ ساتھ پختہ راستے پر تقریباً دس منٹ چلیں۔'}</p>
+        <p>{en ? 'Turn back along the same path. In the late afternoon, pause to watch the light move across the wet sand. Back at your meeting point, leave time for tea or a snack before your ride home.' : 'اسی راستے سے واپس آئیں۔ سہ پہر ڈھلنے پر کچھ دیر رک کر گیلی ریت پر بدلتی روشنی دیکھیں۔ ملاقات کی جگہ پر واپس پہنچ کر روانگی سے پہلے چائے یا ہلکے پھلکے ناشتے کے لیے وقت رکھیں۔'}</p>
+        <a href={seaView.map} class="inline-block rounded-full bg-[#17473e] px-5 py-3 font-bold text-white">{en ? 'Open Sea-View Beach in Google Maps' : 'گوگل میپس پر سی ویو بیچ دیکھیں'} ↗</a>
+      </section>}
       {mazar ? <>
         <p class="mt-4">{en?'For a short visit, choose the garden crossing and the corner view. If the halls are open, leave the second half of your hour for the memorial and collection. Each stop below describes a view or an activity, so several fit into a single walk.':'مختصر سیر کے لیے باغ میں نہروں کا سنگم اور کونے سے عمارت کا منظر چنیں۔ ہال کھلے ہوں تو گھنٹے کا دوسرا نصف مزار اور نوادرات کے لیے رکھیں۔ ذیل میں کئی مناظر ایک ہی چہل قدمی میں دیکھے جا سکتے ہیں۔'}</p>
         {tour[locale].map(([heading,first,second],i)=><section class="mt-8 space-y-3">
