@@ -1,0 +1,40 @@
+---
+import { nearbyPath, visitDetails, type Locale, type Place } from '../data/nearby';
+import practicalData from '../data/karachi-practical.json';
+const {place,stops,locale} = Astro.props as {place:Place;stops:Place[];locale:Locale};
+const en=locale==='en';
+const format=new Intl.NumberFormat(en?'en':'ur-u-nu-arabext');
+const name=place[locale].name;
+const outlying=new Set(['varun-dev-temple','sandspit-beach','french-beach','chaukhandi-tombs']);
+const days=[[place,stops[0]],stops.slice(1,3),stops.slice(3,5)];
+const notes=(item:Place)=>practicalData.practical[item.slug as keyof typeof practicalData.practical][locale];
+const advice=en?[
+  'Choose the visit with the least flexible admission first. Keep a meal break between the two stops and use the second part of the day for a slower walk. If you arrive late, keep the first stop and move the other to another day.',
+  'Check each destination on the map before booking a ride. Use the first visit to anchor the morning, then check whether the second is accepting visitors before leaving for it. Keep the afternoon free if anyone in the group needs a longer rest.',
+  'For a third day, let each person choose one detail to look for at the next stop. Finish before the return journey becomes rushed. If you have an evening departure, choose just the first visit and keep the rest of the day for travel.'
+]:[
+  'جس مقام کے اوقات محدود ہوں اسے پہلے رکھیں۔ دونوں کے درمیان کھانے کا وقفہ دیں اور دن کا دوسرا حصہ آرام سے چلنے کے لیے رکھیں۔ دیر ہو جائے تو پہلا مقام دیکھیں اور دوسرا اگلے دن کے لیے چھوڑ دیں۔',
+  'گاڑی بک کرنے سے پہلے نقشے پر دونوں مقامات دیکھیں۔ پہلا مقام صبح رکھیں اور دوسرے کے لیے نکلنے سے پہلے داخلہ پوچھیں۔ کسی کو زیادہ آرام چاہیے تو دوپہر خالی رکھیں۔',
+  'تیسرے دن ہر فرد اگلے مقام کی ایک خاص چیز چنے۔ واپسی میں جلدی سے پہلے سیر ختم کریں۔ شام کو روانگی ہو تو صرف پہلا مقام دیکھیں اور باقی وقت سفر کے لیے رکھیں۔'
+];
+---
+<section id="itinerary" class="mt-12 space-y-6 leading-9">
+  <h2 class="text-3xl font-bold">{en?`One, two or three days in Karachi starting with ${name}`:`${name} سے کراچی کی ایک، دو یا تین روزہ سیر`}</h2>
+  <p>{en?'For a half day, start with the main visit and add a meal in the same district. For a longer trip, take the days in order or pick the pair that interests you most. The times refer to the visits themselves. Add traffic, entry queues, meals and the return trip separately.':'آدھے دن کے لیے مرکزی سیر کے ساتھ اسی علاقے میں کھانا رکھیں۔ لمبے سفر میں دن ترتیب سے لیں یا پسند کی جوڑی چنیں۔ درج وقت صرف سیر کا ہے۔ ٹریفک، قطار، کھانے اور واپسی کا وقت الگ رکھیں۔'}</p>
+  {days.map((pair,i)=>{
+    const separate=pair.some(p=>outlying.has(p.slug));
+    return <section class="space-y-4 border-s-2 border-[#b68a4a] ps-5">
+      <h3 class="text-2xl font-bold">{(en?['One day','Two days · add a second day','Three days · final day']:['ایک دن','دو دن · دوسرا دن','تین دن · آخری دن'])[i]} · {pair[0][locale].name} {separate?(en?'or':'یا'):'+'} {pair[1][locale].name}</h3>
+      <p>{separate?(en?'Choose just one of these outings. Reserve daylight for the outward and return journey, confirm the pickup first and leave the other option for a separate date.':'ان دونوں میں سے صرف ایک سیر چنیں۔ آنے جانے کے لیے دن کی روشنی رکھیں، پہلے گاڑی طے کریں اور دوسرا مقام الگ دن کے لیے چھوڑ دیں۔'):advice[i]}</p>
+      {pair.map((p,j)=><div>
+        <strong>{p===place?<a class="underline" href="#visitor-facts">{name}</a>:<a class="underline" href={nearbyPath(locale,p.slug)}>{p[locale].name}</a>} · {format.format(p.minutes)} {en?'minutes':'منٹ'}</strong>
+        <p>{p===place?visitDetails[p.slug][locale].faq[1]:notes(p).plan} {j===1?notes(p).notes:''}</p>
+      </div>)}
+    </section>
+  })}
+  <h2 class="text-3xl font-bold">{en?'Getting between stops':'ایک مقام سے دوسرے مقام تک'}</h2>
+  <p>{en?'Use the map for the individual destination before each ride. Long roads can pass several landmarks with similar names. Save the entrance as well as the address, agree where to meet after the visit and check the return route before entering a crowded street.':'ہر سواری سے پہلے متعلقہ مقام کا نقشہ دیکھیں۔ لمبی سڑک پر ملتے جلتے ناموں والی کئی نشانیاں ہو سکتی ہیں۔ پتے کے ساتھ دروازہ محفوظ کریں، واپسی کی جگہ طے کریں اور مصروف گلی میں جانے سے پہلے واپسی کا راستہ دیکھیں۔'}</p>
+  <ul class="list-disc space-y-3 ps-6">
+    {days.map(([a,b])=><li><strong>{a[locale].name} · </strong>{a===place?notes(a).plan:notes(a).notes} <strong>{b[locale].name} · </strong>{visitDetails[b.slug][locale].walk}</li>)}
+  </ul>
+</section>
