@@ -1,9 +1,13 @@
 ---
+import CityStops from './CityStops.astro';
+import KarachiDays from './KarachiDays.astro';
+import { tour, memorialQuestions } from '../data/mazar-tour';
+import { observations } from '../data/observations';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
 import { GUIDE } from '../data/guide';
 import practicalData from '../data/karachi-practical.json';
-import { information, mapUrl, nearbyPath, ratings, relatedPlaces, reviewMapUrl, visitDetails, type Locale, type Place } from '../data/nearby';
+import { places, information, mapUrl, nearbyPath, ratings, relatedPlaces, reviewMapUrl, visitDetails, type Locale, type Place } from '../data/nearby';
 const { locale, place } = Astro.props as { locale: Locale; place: Place };
 const en = locale === 'en';
 const entry = place[locale];
@@ -28,7 +32,11 @@ const rating = mazar ? {score:Number(SITE.ratingValue),count:Number(SITE.reviewC
 const ratingLabel = mazar ? (en ? 'Google Maps · 29 October 2026' : 'گوگل میپس · ۲۹ اکتوبر ۲۰۲۶') : en ? 'Google Travel · Source checked 8 Dec 2026' : 'گوگل ٹریول · ماخذ دیکھا گیا ۸ دسمبر ۲۰۲۶';
 const reviewCount = rating && new Intl.NumberFormat(en ? 'en' : 'ur-u-nu-arabext').format(rating.count);
 const image = mazar ? '/images/mazar-upper.webp' : place.photo ? `/images/karachi/${place.slug}.webp` : undefined;
-const title = en ? `${entry.name} visitor guide | Karachi` : `${entry.name} کی سیر | کراچی`;
+const shortName = mazar ? 'Mazar-e-Quaid' : entry.name.replace(/, Karachi$/, '');
+const preposition = place.slug === 'burns-road' ? 'on' : 'at';
+const headline = en ? `Things to Do ${preposition} ${shortName}` : `${mazar?'مزارِ قائد':entry.name} میں کیا دیکھیں؟`;
+const title = en ? (headline.includes("Karachi") ? headline : `${headline} | Karachi`) : `${headline} | کراچی`;
+const number = new Intl.NumberFormat(en?'en':'ur-u-nu-arabext');
 const path = nearbyPath('ur', place.slug);
 const canonical = new URL(nearbyPath(locale, place.slug), Astro.site).href;
 const schema = {
@@ -56,7 +64,7 @@ const section = en ? {
   visitWindow: 'موزوں وقت اور زائرین کا داخلہ', admission: 'ٹکٹ اور اخراجات', appeal: 'تاریخ، بناوٹ اور دیکھنے کی خاص باتیں',
   advice: 'روانگی سے پہلے', lodging: 'قیام کے لیے علاقہ', access: 'زائرین کی رسائی', pairing: 'ساتھ دیکھنے کا مقام',
 };
-const faq = [
+const faq = mazar ? memorialQuestions[locale] : [
   copy.faq,
   [en ? `Where is ${entry.name}?` : `${entry.name} کہاں ہے؟`, entry.address],
   [en ? 'How long should I allow?' : 'کتنا وقت رکھوں؟', time],
@@ -71,15 +79,7 @@ const faq = [
   [en ? 'Where should I stay for this trip?' : 'اس سیر کے لیے کہاں قیام کروں؟', lodging],
 ];
 const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))};
-const experiences = en ? [
-  ['Follow the line of the garden', 'Start far enough back to see the entire platform. Walk towards the arch and watch the base disappear from view. The change in scale is easiest to see when you follow a single straight path.'],
-  ['Read the marble in shadow', 'From one corner, compare the bright face with the shaded one. Trace the curve of each opening up to its highest point, then look at the smaller curve of the dome above it.'],
-  ['Explore the exhibition in pairs', 'At Aiwan-e-Nawadrat, pick a personal object and a public gift. A desk accessory and a formal address tell different stories about the same working day.'],
-] : [
-  ['باغ کی سیدھی روش پر چلیں', 'اتنا پیچھے کھڑے ہوں کہ پورا چبوترہ دکھائی دے۔ محراب کی طرف بڑھتے ہوئے دیکھیں کہ عمارت کی بنیاد کیسے نظروں سے اوجھل ہوتی ہے۔ سیدھی روش پر چلتے ہوئے عمارت کے حجم میں یہ تبدیلی خوب محسوس ہوتی ہے۔'],
-  ['روشنی اور سائے میں سنگِ مرمر دیکھیں', 'ایک کونے سے دھوپ اور سائے والے رخ کا موازنہ کریں۔ دونوں محرابوں کی خم دار لکیر کو بلند ترین مقام تک دیکھیں، پھر اوپر گنبد کے چھوٹے خم پر نظر ڈالیں۔'],
-  ['نمائش میں دو چیزوں کا موازنہ کریں', 'ایوانِ نوادرات میں ذاتی استعمال کی ایک چیز اور ایک عوامی تحفہ چنیں۔ میز پر استعمال ہونے والی چیز اور رسمی سپاس نامہ ایک ہی دن کے کام کے دو الگ پہلو دکھاتے ہیں۔'],
-];
+const extensions = ['quaid-e-azam-house','frere-hall','wazir-mansion','sbp-museum','burns-road'].map(slug=>places.find(p=>p.slug===slug)!);
 const nearby = relatedPlaces(place.slug);
 const next = nearby[0];
 ---
@@ -90,7 +90,7 @@ const next = nearby[0];
     <div class:list={['container-shell grid items-start gap-10', image && 'lg:grid-cols-2']}>
       <div class="min-w-0">
         <a class="text-[#e9c77a] underline" href={nearbyPath(locale)}>{labels.directory}</a>
-        <h1 class="guide-title mt-5 text-4xl font-bold lg:text-5xl">{entry.name}</h1>
+        <h1 class="guide-title mt-5 text-4xl font-bold lg:text-5xl">{headline}</h1>
         <p class="mt-5 text-lg leading-9">{local.tagline}</p>
         <p class="mt-5 leading-8">{entry.address}<span class="block">{access}</span></p>
         {rating && <p class="mt-4 leading-8">
@@ -108,12 +108,16 @@ const next = nearby[0];
   </section>
   <section class="bg-[#e9dfc9] py-12">
     <div class="container-shell max-w-4xl">
-      <h2 class="text-3xl font-bold">{section.explore}</h2>
+      <h2 class="text-3xl font-bold">{en ? `Why visit ${entry.name}?` : `${entry.name} کی سیر کیوں کریں؟`}</h2>
       <p class="mt-4 leading-9">{entry.intro}</p>
       <h2 class="mt-7 text-2xl font-bold">{labels.planning}</h2>
       <p class="mt-3 leading-9">{time} {local.plan}</p>
-      <h2 class="mt-7 text-2xl font-bold">{labels.features}</h2>
-      <p class="mt-3 leading-9">{local.tagline}</p>
+      <nav class="mt-6 flex flex-wrap gap-x-6 gap-y-3 font-bold leading-8 underline">
+        <a href="#highlights">{labels.features}</a>
+        <a href="#itinerary">{en?'Itinerary':'سیر کا پروگرام'}</a>
+        <a href="#visitor-facts">{labels.facts}</a>
+        <a href="#faq">{labels.faq}</a>
+      </nav>
       <h2 id="about" class="mt-7 text-2xl font-bold">{en ? `About ${entry.name}` : `${entry.name} کے بارے میں`}</h2>
       {management && <p class="mt-5 leading-9"><strong>{labels.manager} · </strong>{management}</p>}
       <p class="mt-4 leading-9">{copy.history}</p>
@@ -121,15 +125,28 @@ const next = nearby[0];
     </div>
   </section>
   <section class="container-shell max-w-4xl py-12">
-    {mazar && <article class="mb-12 space-y-5 leading-9">
-      <h2 class="text-3xl font-bold">{en ? 'Things to do at Mazar-e-Quaid' : 'مزارِ قائد میں کیا دیکھیں؟'}</h2>
-      <h3 class="text-2xl font-bold">{en ? 'Why visit the memorial?' : 'مزار کی سیر کیوں کریں؟'}</h3>
-      <p>{en ? 'The garden gives you a view of Karachi’s national monument at city scale. Inside the collection, a pair of shoes brings the story back to the person commemorated here. Plan for both views when the grounds and hall are open.' : 'باغ سے کراچی کی قومی یادگار کی وسعت نظر آتی ہے۔ نمائش میں جوتوں کا ایک جوڑا اسی شخصیت کی روزمرہ زندگی کی جھلک دکھاتا ہے۔ باغ اور ہال دونوں کھلے ہوں تو دونوں کے لیے وقت نکالیں۔'}</p>
-      {experiences.map(([heading,body],i)=><section><h3 class="text-xl font-bold">{en?i+1:['۱','۲','۳'][i]}. {heading}</h3><p>{body}</p></section>)}
-      <h2 class="text-3xl font-bold">{en ? 'Suggested Karachi itinerary' : 'کراچی کی سیر کا مجوزہ پروگرام'}</h2>
-      {nearby.map((item,i)=><section><h3 class="text-xl font-bold">{(en?['Half a day','One day','Two days']:['آدھا دن','ایک دن','دو دن'])[i]} · <a class="underline" href={nearbyPath(locale,item.slug)}>{item[locale].name}</a></h3>
-      <p>{(en?['After the memorial, take a car to Flagstaff House to see the domestic side of Jinnah’s life.','Continue from Flagstaff House to the gardens of Frere Hall. Compare its pointed stone arches with the marble curves at the mausoleum.','On the second morning start in Kharadar at Jinnah’s birthplace. Leave time to walk the last stretch through the market streets.']:['مزار کے بعد گاڑی سے فلیگ اسٹاف ہاؤس جائیں اور قائد اعظم کی گھریلو زندگی کی جھلک دیکھیں۔','فلیگ اسٹاف ہاؤس سے فریئر ہال کے باغ جائیں۔ پتھر کی نوک دار محرابوں کا موازنہ مزار کی سنگِ مرمر کی خم دار محرابوں سے کریں۔','دوسرے دن صبح کھارادر میں قائد اعظم کی جائے پیدائش سے آغاز کریں۔ بازار کی گلیوں میں آخری حصہ پیدل طے کرنے کے لیے وقت رکھیں۔'])[i]}</p></section>)}
-    </article>}
+    <article id="highlights" class="mb-12 leading-9">
+      <h2 class="text-3xl font-bold">{mazar ? (en?'10 things to see in the mausoleum complex':'مزار کے احاطے میں دیکھنے کی ۱۰ خاص چیزیں') : (en?`How to explore ${entry.name}`:`${entry.name} کی سیر کیسے کریں؟`)}</h2>
+      {mazar ? <>
+        <p class="mt-4">{en?'For a short visit, choose the garden crossing and the corner view. If the halls are open, leave the second half of your hour for the memorial and collection. Each stop below describes a view or an activity, so several fit into a single walk.':'مختصر سیر کے لیے باغ میں نہروں کا سنگم اور کونے سے عمارت کا منظر چنیں۔ ہال کھلے ہوں تو گھنٹے کا دوسرا نصف مزار اور نوادرات کے لیے رکھیں۔ ذیل میں کئی مناظر ایک ہی چہل قدمی میں دیکھے جا سکتے ہیں۔'}</p>
+        {tour[locale].map(([heading,first,second],i)=><section class="mt-8 space-y-3">
+          <h3 class="text-2xl font-bold">{number.format(i+1)}. {heading}</h3>
+          <p>{first}</p><p>{second}</p>
+        </section>)}
+        <h2 class="mt-12 text-3xl font-bold">{en?'Five ways to continue beyond the gates':'مزار کے بعد شہر میں پانچ مزید تجربے'}</h2>
+        <p class="mt-4">{en?'These are separate destinations across Karachi. Choose one for a half-day outing or follow the longer plans below. Each has its own map and visiting arrangements.':'یہ کراچی میں الگ الگ مقامات ہیں۔ آدھے دن کے لیے ایک چنیں یا نیچے دیا گیا طویل پروگرام اپنائیں۔ ہر مقام کا نقشہ اور داخلے کا انتظام الگ ہے۔'}</p>
+        <CityStops {locale} stops={extensions} offset={10} photos/>
+        <KarachiDays {locale}/>
+      </> : <>
+        {[[labels.arrival,entry.travel,local.notes],[local.tagline,copy.features,observations[place.slug][locale]],[labels.walk,copy.walk,copy.photo]].map(([heading,first,second],i)=>
+          <section class="mt-7 space-y-3"><h3 class="text-2xl font-bold">{number.format(i+1)}. {heading}</h3><p>{first}</p><p>{second}</p></section>)}
+        <section id="itinerary" class="mt-12">
+          <h2 class="text-3xl font-bold">{en?`What to pair with ${entry.name}`:`${entry.name} کے ساتھ اور کیا دیکھیں؟`}</h2>
+          <p class="mt-4">{en?'Choose one of these stops to extend your outing. The times cover the visit itself. Allow extra time for travel and check the next entrance before leaving.':'سیر بڑھانے کے لیے ان میں سے ایک مقام چنیں۔ درج وقت صرف سیر کا ہے۔ سفر کے لیے الگ وقت رکھیں اور روانگی سے پہلے اگلے مقام پر داخلے کا پتا کریں۔'}</p>
+          <CityStops {locale} stops={nearby.slice(0,2)}/>
+        </section>
+      </>}
+    </article>
     <h2 id="visitor-facts" class="text-3xl font-bold">{labels.facts}</h2>
     <dl class="mt-3 grid gap-3 rounded-xl border border-[#162b27]/15 bg-white p-5 leading-8 sm:grid-cols-[auto_1fr]">
       <dt class="font-bold">{section.type}</dt><dd>{profile.type}</dd>
@@ -139,27 +156,17 @@ const next = nearby[0];
       <dt class="font-bold">{publishedHours ? labels.hours : section.access}</dt><dd>{access}</dd>
       <dt class="font-bold">{section.admission}</dt><dd>{admission}</dd>
     </dl>
-    <h3 class="mt-7 text-xl font-bold">{publishedHours ? labels.hours : section.visitWindow}</h3>
-    <p class="mt-3 leading-9">{access}</p>
-    <h3 class="mt-7 text-xl font-bold">{section.admission}</h3>
-    <p class="mt-3 leading-9">{admission}</p>
-    <h3 class="mt-7 text-xl font-bold">{labels.travel}</h3>
-    <p class="mt-3 leading-9">{entry.travel}</p>
-    <h3 class="mt-7 text-xl font-bold">{section.appeal}</h3>
-    <p class="mt-3 leading-9">{copy.features}</p>
-    <h3 class="mt-7 text-xl font-bold" id="route">{labels.walk}</h3>
-    <ol class="mt-4 list-decimal space-y-3 ps-6 leading-8">
-      <li><strong>{labels.arrival}</strong><p><a class="underline" href={map}>{entry.address}</a></p></li>
-      <li><strong>{labels.onSite}</strong><p>{copy.walk}</p></li>
-      {nearby[0] && <li><strong>{labels.onward}</strong><p><a class="underline" href={nearbyPath(locale, nearby[0].slug)}>{nearby[0][locale].name}</a></p></li>}
-    </ol>
-    <h3 class="mt-7 text-xl font-bold">{section.advice}</h3>
-    <p class="mt-3 leading-9">{local.notes}</p>
-    <h3 class="mt-7 text-xl font-bold">{labels.photo}</h3>
-    <p class="mt-3 leading-9">{copy.photo}</p>
+    <h3 class="mt-7 text-xl font-bold" id="route">{mazar ? (en?'Getting there and visiting respectfully':'آمد و رفت اور آدابِ زیارت') : labels.walk}</h3>
+    {mazar ? <div class="mt-4 space-y-4 leading-9">
+      <p>{entry.travel}</p><p>{copy.walk}</p><p>{copy.features}</p>
+      <ul class="list-disc space-y-3 ps-6"><li>{local.notes}</li><li>{copy.photo}</li>
+      <li><a class="underline" href={SITE.authority}>{en?'Check gates, admission and hours with QMMB':'بورڈ سے دروازوں، داخلے اور اوقات کی تفصیل لیں'}</a></li></ul>
+    </div> : <p class="mt-3 leading-9"><a class="underline" href={map}>{entry.name}</a> · {time}
+      {next && <> → <a class="underline" href={nearbyPath(locale,next.slug)}>{next[locale].name}</a> · {number.format(next.minutes)} {en?'minutes':'منٹ'}</>}
+    </p>}
     <h3 class="mt-7 text-xl font-bold">{section.lodging}</h3>
     <p class="mt-3 leading-9">{lodging}</p>
-    {next && <p class="mt-2">{section.pairing} · <a class="underline" href={nearbyPath(locale, next.slug)}>{next[locale].name}</a></p>}
+    {mazar && next && <p class="mt-2">{section.pairing} · <a class="underline" href={nearbyPath(locale, next.slug)}>{next[locale].name}</a></p>}
     <h3 id="visitor-reviews" class="mt-7 text-xl font-bold">{labels.reviews}</h3>
     {rating && <p class="mt-3 leading-9"><bdi dir="ltr" class="font-bold">{rating.score.toFixed(1)} / 5</bdi> · {reviewCount} {en ? 'reviews' : 'آرا'} · <a class="underline" href={rating.source}>{ratingLabel}</a></p>}
     <p class="mt-3 leading-9"><a class="underline" href={reviewsMap}>{en ? 'Find this place and its reviews on Google Maps' : 'گوگل میپس پر یہ مقام اور زائرین کی آرا تلاش کریں'} ↗</a></p>
@@ -173,6 +180,7 @@ const next = nearby[0];
       </div>
       <h2 class="mt-9 text-2xl font-bold">{labels.sources}</h2>
       <ul class="mt-3 list-disc space-y-2 ps-6">
+        {mazar && <li><a class="underline" href="https://qmmb.gov.pk/mausoleum-1.html">{en?'Garden design and memorial history · QMMB':'باغ کا نقشہ اور مزار کی تاریخ · انتظامی بورڈ'}</a></li>}
         {info?.source && <li><a class="underline" href={info.source}>{en ? 'Venue or tourism authority' : 'مقام یا محکمۂ سیاحت'}</a></li>}
         {info?.visitorSource && <li><a class="underline" href={info.visitorSource}>{en ? 'Hours, tickets and visitor information' : 'اوقات، ٹکٹ اور زائرین کی معلومات'}</a></li>}
         <li><a class="underline" href={place.source}>{en ? 'Background and location reference' : 'تعارف اور مقام کا حوالہ'}</a></li>

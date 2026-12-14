@@ -1,12 +1,16 @@
 ---
+import KarachiDays from './KarachiDays.astro';
+import CityStops from './CityStops.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { nearbyPath, places, type Locale } from '../data/nearby';
+import { nearbyPath, places, visitDetails, type Locale } from '../data/nearby';
 const { locale } = Astro.props as { locale: Locale };
 const en = locale === 'en';
-const title = en ? 'Places to visit near Mazar-e-Quaid and across Karachi' : 'مزارِ قائد کے قریب اور کراچی کے دیدنی مقامات';
+const title = en ? 'Things to Do in Karachi from Mazar-e-Quaid' : 'مزارِ قائد سے کراچی کی سیر کیسے کریں؟';
 const description = en
   ? 'Plan a Karachi outing from Mazar-e-Quaid with museum, architecture and coastal guides, photos and directions.'
   : 'عجائب گھروں، تاریخی عمارتوں اور ساحلی مقامات کی تصاویر اور راستوں کے ساتھ مزارِ قائد سے کراچی کی سیر ترتیب دیں۔';
+const featured = ['mazar-e-quaid','quaid-e-azam-house','frere-hall','empress-market','st-patricks-cathedral','burns-road','wazir-mansion','denso-hall','sbp-museum','national-museum','magnifiscience-centre','mohatta-palace','bagh-ibn-e-qasim','clifton-beach','chaukhandi-tombs'].map(slug=>places.find(item=>item.slug===slug)!);
+const questions = featured.filter(p=>!['st-patricks-cathedral','denso-hall','bagh-ibn-e-qasim'].includes(p.slug));
 ---
 <BaseLayout {locale} pagePath="/nearby/" {title} {description}>
   <section class="bg-[#17473e] py-12 text-white">
@@ -16,6 +20,27 @@ const description = en
       <p class="mt-5 max-w-3xl leading-9">{description}</p>
     </div>
   </section>
+  <article class="container-shell max-w-4xl py-12 leading-9">
+    <nav class="mb-8 flex flex-wrap gap-5 font-bold underline">
+      <a href="#best">{en?'Top 15':'۱۵ خاص مقامات'}</a>
+      <a href="#itinerary">{en?'Day plans':'روزانہ کا پروگرام'}</a>
+      <a href="#questions">{en?'FAQs':'عام سوالات'}</a>
+      <a href="#all">{en?'All 34 guides':'تمام ۳۴ مقامات'}</a>
+    </nav>
+    <h2 class="text-3xl font-bold">{en?'Why start at Mazar-e-Quaid?':'سیر مزارِ قائد سے کیوں شروع کریں؟'}</h2>
+    <p class="mt-4">{en?'Two views of Karachi are only a ride apart. At the mausoleum, a long garden opens up to a single white dome. In Kharadar, a narrow lane brings you almost to the front door of Jinnah’s birthplace. Between them lie market halls, civic buildings and museums that tell the story of a port city.':'کراچی کے دو الگ مناظر کے درمیان صرف ایک سواری کا فاصلہ ہے۔ مزار پر لمبے باغ کے آخر میں سفید گنبد نظر آتا ہے۔ کھارادر کی تنگ گلی آپ کو قائد اعظم کی جائے پیدائش کے دروازے تک لے جاتی ہے۔ درمیان میں بازار، شہری عمارتیں اور عجائب گھر بندرگاہ کی کہانی سناتے ہیں۔'}</p>
+    <p class="mt-4">{en?'Pick a district for each half day. The first six ideas cover the memorial, Civil Lines and Saddar. The next five take you towards the old city and its collections. Save Clifton for the coast and give Chaukhandi its own trip east.':'ہر آدھے دن کے لیے ایک علاقہ چنیں۔ پہلے چھ مقامات مزار، سول لائنز اور صدر کے ہیں۔ اگلے پانچ پرانے شہر اور اس کے عجائب گھروں کی طرف لے جاتے ہیں۔ ساحل کے لیے کلفٹن رکھیں اور مشرق میں چوکنڈی کا الگ سفر کریں۔'}</p>
+    <h2 id="best" class="mt-10 text-3xl font-bold">{en?'15 places to explore in Karachi':'کراچی کے ۱۵ دیدنی مقامات'}</h2>
+    <CityStops {locale} stops={featured} photos/>
+    <KarachiDays {locale}/>
+    <h2 id="questions" class="text-3xl font-bold">{en?'Questions about visiting Karachi':'کراچی کی سیر کے بارے میں عام سوالات'}</h2>
+    {questions.map(item=><details class="border-b border-[#162b27]/20 py-5">
+      <summary class="cursor-pointer text-lg font-bold">{item[locale].name} · {visitDetails[item.slug][locale].faq[0]}</summary>
+      <p>{visitDetails[item.slug][locale].faq[1]}</p>
+      <a class="underline" href={nearbyPath(locale,item.slug)}>{item[locale].name}</a>
+    </details>)}
+  </article>
+  <h2 class="container-shell text-3xl font-bold" id="all">{en?'All 34 Karachi visitor guides':'کراچی کے تمام ۳۴ مقامات کی رہنمائی'}</h2>
   <section class="container-shell grid gap-5 py-12 sm:grid-cols-2 lg:grid-cols-3" aria-label={title}>
     {places.map((place,i) => <article class="rounded-xl border border-[#162b27]/15 bg-white p-6">
       <h2 class="text-2xl font-bold"><a class="underline" href={nearbyPath(locale, place.slug)}>{new Intl.NumberFormat(en?'en':'ur-u-nu-arabext').format(i+1)}. {place[locale].name}</a></h2>

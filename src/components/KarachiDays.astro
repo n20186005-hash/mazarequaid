@@ -1,0 +1,34 @@
+---
+import { nearbyPath, places, type Locale } from '../data/nearby';
+const {locale} = Astro.props as {locale: Locale};
+const en = locale === 'en';
+const plans = [
+  {stops:['mazar-e-quaid','quaid-e-azam-house','frere-hall'],
+  en:['One day · Jinnah and Civil Lines','Begin with the garden and mausoleum in the first available daylight slot. After an hour, take a car to Flagstaff House. Allow 45 minutes there and pause for lunch before the walk through Frere Hall’s gardens. Look for the contrast between the white dome and the hall’s pointed stone arches.','If the mausoleum grounds are closed, start at Flagstaff House. A longer visit to Frere Hall gives you time to see the ceiling mural when the gallery is open.'],
+  ur:['ایک دن · قائد اعظم اور سول لائنز','دن کی روشنی میں داخلے کے پہلے دستیاب وقت پر باغ اور مزار سے شروع کریں۔ ایک گھنٹے بعد گاڑی سے فلیگ اسٹاف ہاؤس جائیں۔ وہاں پینتالیس منٹ رکھیں اور دوپہر کے کھانے کے بعد فریئر ہال کے باغ میں چہل قدمی کریں۔ سفید گنبد اور ہال کی نوک دار پتھریلی محرابوں کا فرق دیکھیں۔','مزار کا احاطہ بند ہو تو فلیگ اسٹاف ہاؤس سے شروع کریں۔ فریئر ہال کے لیے زیادہ وقت بچ جائے گا اور گیلری کھلی ہو تو چھت کی مصوری بھی دیکھ سکیں گے۔']},
+  {stops:['wazir-mansion','denso-hall','sbp-museum','burns-road'],
+  en:['Two days · Add the old port neighbourhoods','Spend the second morning in Kharadar. Walk the last stretch to Wazir Mansion, then head to Denso Hall for its clock and carved stonework. Have lunch before the banking district, unless the museum’s last admission makes it the first stop of the day.','At the State Bank Museum, look for a design you recognise from the currency at the memorial. Finish with a shared main dish and a separate dessert stop on Burns Road. Allow a ride between neighbourhoods.'],
+  ur:['دو دن · پرانی بندرگاہ کے محلے شامل کریں','دوسری صبح کھارادر میں گزاریں۔ وزیر مینشن تک آخری حصہ پیدل چلیں، پھر ڈینسو ہال کی گھڑی اور پتھر کی تراش دیکھیں۔ بینکوں کے علاقے میں جانے سے پہلے کھانا کھا لیں۔ میوزیم میں آخری داخلہ جلد ہو تو اسے دن میں پہلے رکھیں۔','اسٹیٹ بینک میوزیم میں وہ نقش تلاش کریں جو مزار کے مجموعے میں نوٹوں پر دیکھا تھا۔ شام کو برنس روڈ پر ایک کھانا بانٹ کر کھائیں اور مٹھائی دوسری دکان سے لیں۔ محلوں کے درمیان گاڑی کا وقت رکھیں۔']},
+  {stops:['mohatta-palace','bagh-ibn-e-qasim','clifton-beach'],
+  en:['Three days · Make room for Clifton','Give the third day to a single district. Start with an exhibition at Mohatta Palace, leaving time outside for the pink and yellow stone. Take a lunch break, then choose a short loop through Bagh Ibn-e-Qasim when the heat eases.','End on the paved side of Sea View while there is still daylight. With tired children, skip the garden loop and go straight to the promenade. Agree on an identifiable pickup point before you set off.'],
+  ur:['تین دن · کلفٹن کے لیے وقت نکالیں','تیسرا دن ایک ہی علاقے میں گزاریں۔ موہٹہ پیلس کی نمائش سے آغاز کریں اور باہر گلابی اور زرد پتھر دیکھنے کے لیے وقت رکھیں۔ دوپہر کے کھانے کے بعد گرمی کم ہو تو باغ ابنِ قاسم میں مختصر چکر لگائیں۔','دن کی روشنی میں سی ویو کے پختہ کنارے پر سیر ختم کریں۔ بچے تھکے ہوں تو باغ کا چکر چھوڑ کر سیدھا ساحل کی طرف جائیں۔ چلنے سے پہلے واپسی کی گاڑی کے لیے واضح نشانی طے کریں۔']}
+];
+---
+<section class="my-12 space-y-6 leading-9" id="itinerary">
+  <h2 class="text-3xl font-bold">{en?'How to spend one, two or three days in Karachi':'کراچی میں ایک، دو یا تین دن کیسے گزاریں؟'}</h2>
+  <p>{en?'With just half a day, pair the memorial with Flagstaff House and stop there. Suggested visit times exclude traffic, queues and meals. Check admission at each museum before fixing the order.':'آدھا دن ہو تو مزار اور فلیگ اسٹاف ہاؤس تک سیر محدود رکھیں۔ تجویز کردہ وقت میں ٹریفک، قطار اور کھانا شامل نہیں۔ ترتیب طے کرنے سے پہلے ہر عجائب گھر کے اوقات معلوم کریں۔'}</p>
+  {plans.map(plan=><section class="space-y-3 border-s-2 border-[#b68a4a] ps-5">
+    <h3 class="text-2xl font-bold">{plan[locale][0]}</h3>
+    <div class="flex flex-wrap gap-x-5 text-base font-bold text-[#17473e]">{plan.stops.map(slug=><a class="underline" href={nearbyPath(locale,slug)}>{places.find(p=>p.slug===slug)![locale].name}</a>)}</div>
+    <p>{plan[locale][1]}</p><p>{plan[locale][2]}</p>
+  </section>)}
+  <h2 class="text-3xl font-bold">{en?'Best time to visit and how to get around':'سیر کا موزوں وقت اور آمد و رفت'}</h2>
+  <p>{en?'For long outdoor walks, plan for the cooler months around November to February. In warmer weather, save the garden and market lanes for the cooler ends of the day, within public opening hours. Use the middle of the day for a gallery or a long lunch.':'لمبی پیدل سیر کے لیے نومبر سے فروری کے نسبتاً ٹھنڈے مہینے چنیں۔ گرمی میں اوقاتِ کار کے اندر باغ اور بازار کی گلیوں کے لیے صبح یا شام کا ٹھنڈا وقت رکھیں۔ دوپہر گیلری یا کھانے کے لیے چھوڑ دیں۔'}</p>
+  <p>{en?'Use a taxi or ride service between districts. Show the driver the individual map pin, especially for the three sites associated with Jinnah. For Kharadar, agree on the last accessible corner and save the pickup location before entering the lanes.':'مختلف علاقوں کے درمیان ٹیکسی یا کرائے کی گاڑی لیں۔ خصوصاً قائد اعظم سے وابستہ تینوں مقامات کے لیے ڈرائیور کو متعلقہ نقشہ دکھائیں۔ کھارادر میں گلیوں میں جانے سے پہلے گاڑی پہنچنے کا آخری موڑ طے کریں اور واپسی کی جگہ محفوظ کر لیں۔'}</p>
+  <h2 class="text-3xl font-bold">{en?'Which stops are worth the extra time?':'کن مقامات کے لیے اضافی وقت رکھیں؟'}</h2>
+  <ul class="list-disc space-y-3 ps-6">
+    <li>{en?'For family history, keep Wazir Mansion and Flagstaff House. The old neighbourhood and the spacious verandas tell different parts of Jinnah’s story.':'خاندانی تاریخ کے لیے وزیر مینشن اور فلیگ اسٹاف ہاؤس رکھیں۔ پرانا محلہ اور کشادہ برآمدے جناح کی زندگی کے الگ ادوار دکھاتے ہیں۔'}</li>
+    <li>{en?'For architecture, choose Frere Hall and Mohatta Palace. Both reward a slow circuit outside even if you only have time for one exhibition.':'فن تعمیر کے لیے فریئر ہال اور موہٹہ پیلس چنیں۔ صرف ایک نمائش کا وقت ہو تب بھی دونوں عمارتوں کے باہر آرام سے چکر لگائیں۔'}</li>
+    <li>{en?'For younger children, swap a second museum for the hands-on exhibits at ':'چھوٹے بچوں کے لیے دوسرے عجائب گھر کی جگہ عملی تجربوں کا انتخاب کریں۔ '}<a class="underline" href={nearbyPath(locale,'magnifiscience-centre')}>{places.find(p=>p.slug==='magnifiscience-centre')![locale].name}</a>.</li>
+  </ul>
+</section>
